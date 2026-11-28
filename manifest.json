@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-11-28T14:04:27.147Z",
+  "updated": "2026-11-28T14:09:21.350Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -88,21 +88,21 @@
       "color": "#8b5cf6",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/glance.png",
-      "version": "0.2.0",
-      "notes": "AI-upscaler (AnimeJaNai) voor anime",
+      "version": "0.3.0",
+      "notes": "Schermdelen naar je tv (Smart View, Miracast, Cast): de film, serie of livestream staat nu zelf schermvullend op de tv en je telefoon is de afstandsbediening.",
       "planned": [],
       "platforms": {
         "android": {
-          "version": "0.1.0",
-          "file": "Glance-0.1.0-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.1.0/Glance-0.1.0-android.apk.nxe",
+          "version": "0.3.0",
+          "file": "Glance-0.3.0-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.3.0/Glance-0.3.0-android.apk.nxe",
           "encrypted": true,
-          "sha256": "69e4649fcca542f15c2a0460440f8b8f51883b7e0e8bd84910fb8436e35fcb02",
-          "sig": "qstmCF1eW9FSU4u7nIRXbYBpkMamix+UfXiR/os9uHoC0Dgnpve+UaF94rTs7JKQqmyRm3gpvBf5PB5loRnKCA==",
-          "size": 8555427,
-          "published": "2026-11-23T16:47:49.407Z",
+          "sha256": "efafb99bb9a24f17978e781dca517c805c8cd49cfa049a2e3ecdabe73fa97f4c",
+          "sig": "zjwCIGzL/1Rs3zTIRcHHbtaA2G8XqP69XZkhywiLACTCTk3V2YE0yXoPeUqQbhCy1Cm+/W595/iRzDXw9+4EBA==",
+          "size": 8555423,
+          "published": "2026-11-28T14:09:21.350Z",
           "package": "app.glance.android",
-          "versionCode": 1000
+          "versionCode": 3000
         },
         "windows": {
           "version": "0.2.0",
