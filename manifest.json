@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-11-28T20:34:02.821Z",
+  "updated": "2026-11-28T21:47:01.082Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -88,8 +88,8 @@
       "color": "#8b5cf6",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/glance.png",
-      "version": "0.3.0",
-      "notes": "Schermdelen naar je tv (Smart View, Miracast, Cast): de film, serie of livestream staat nu zelf schermvullend op de tv en je telefoon is de afstandsbediening.",
+      "version": "0.3.1",
+      "notes": "Black or purple picture: Glance restarts the picture by itself, plus Playback options > Fix picture. Player log for problems.",
       "planned": [],
       "platforms": {
         "android": {
@@ -105,14 +105,14 @@
           "versionCode": 3000
         },
         "windows": {
-          "version": "0.2.0",
-          "file": "Glance-0.2.0-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.2.0/Glance-0.2.0-windows-x64-setup.exe.nxe",
+          "version": "0.3.1",
+          "file": "Glance-0.3.1-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.3.1/Glance-0.3.1-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "d3eefa752e8e38c03e0957b2188c7644c24b7589bd7f8fa80441bf2ee547c479",
-          "sig": "yYBBfxG7gzoXEwDd9nkc0Bbw1jNLgLc7pB090emqKfB4FZ5xb0itl0xCUANM28MWq4B4evtOgfKirpmApXN7Dg==",
-          "size": 61582901,
-          "published": "2026-11-25T15:00:12.400Z",
+          "sha256": "6dfe6470aeeb2d937f6278d84a74e30036cb2d3ee573cea190e23c8f778b323f",
+          "sig": "M8rCS4kQiaCPhhaX9MUjxSsT3dUWtrs/tLevHi0mAm+b1sI2+e6QTVivWUCE6Eaghz126993PV+NvRLqhe5KAA==",
+          "size": 61608949,
+          "published": "2026-11-28T21:47:01.082Z",
           "exe": "glance-desktop.exe",
           "productName": "Glance"
         }
