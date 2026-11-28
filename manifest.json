@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-11-28T22:06:50.880Z",
+  "updated": "2026-11-28T22:31:56.515Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -88,8 +88,8 @@
       "color": "#8b5cf6",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/glance.png",
-      "version": "0.3.2",
-      "notes": "Fix picture now uses a safe mode without the AI upscaler engine and with the simpler renderer, and remembers it on that PC.",
+      "version": "0.3.3",
+      "notes": "AI upscaler only starts its engine when a video actually uses the AI (no more black picture on PCs where it fails), switches at the same spot, and falls back to Anime4K with a message if it doesn't work.",
       "planned": [],
       "platforms": {
         "android": {
@@ -105,14 +105,14 @@
           "versionCode": 3000
         },
         "windows": {
-          "version": "0.3.2",
-          "file": "Glance-0.3.2-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.3.2/Glance-0.3.2-windows-x64-setup.exe.nxe",
+          "version": "0.3.3",
+          "file": "Glance-0.3.3-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.3.3/Glance-0.3.3-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "828f45278731799e7848160baf31b6bda2f602df6fac33618ad067bf2b9b085e",
-          "sig": "Tx2aKznwbqcKcwzGMGhhMRUPVImttLTecxshRG4uNw9wsvPemuhu95+Uy/Mfa55z6eILjTbHccVRBNfQXc0XCw==",
-          "size": 61609946,
-          "published": "2026-11-28T22:06:50.880Z",
+          "sha256": "76e8b8ebe53bc47289530b9597f452b788604952bed17d0d813e0ad89fbf664e",
+          "sig": "9YaNEIFhSAxf6UAq+GMjQk5nzShHwHYsrnuufmux4pvWlMSzKIy+R3929HOWwjyAlZI2W5/w8zfGY7QiVjb2Bw==",
+          "size": 61602070,
+          "published": "2026-11-28T22:31:56.515Z",
           "exe": "glance-desktop.exe",
           "productName": "Glance"
         }
