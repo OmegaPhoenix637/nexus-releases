@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-11-28T13:57:54.632Z",
+  "updated": "2026-11-28T14:04:27.147Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -12,8 +12,8 @@
       "color": "#8b5cf6",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
-      "version": "0.1.10",
-      "notes": "All apps can be open at the same time (Windows). iPhone: Twincord 4.1.2 with all chat settings, per-person volume, photos, files, videos, GIFs, voice messages, edit, forward, search, account settings.",
+      "version": "0.1.11",
+      "notes": "Bijgewerkt: ZeroClip",
       "planned": [],
       "platforms": {
         "windows": {
@@ -41,14 +41,14 @@
           "versionCode": 1006
         },
         "ios": {
-          "version": "0.1.10",
-          "file": "Nexus-0.1.10-ios.ipa",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.10/Nexus-0.1.10-ios.ipa",
+          "version": "0.1.11",
+          "file": "Nexus-0.1.11-ios.ipa",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.11/Nexus-0.1.11-ios.ipa",
           "encrypted": false,
-          "sha256": "2805d038f362c3d7f385ef8d18f27a1539a38ed04a7b719d9c2541e717f5ba58",
-          "sig": "jLbl0ytP3roTQfXKSzXEpS/8lnDASq4OVAzOblrHunMWcOAg76ylgJsPCt6OxGxXaqPawSYqlIm31EK/EFCHAQ==",
-          "size": 26123705,
-          "published": "2026-11-27T18:36:45.667Z",
+          "sha256": "d8adeb74c7c3171adbdd6b5f4f81fc4533219b0a543bedeeed7ebc142a30c0fb",
+          "sig": "AjmXId5dY1Iac3KvKWWAQWWGvhc8FSvn6S0poaPma15NzsN/lfiKQej5dTSMg9EvIfsMYE4uC3mnNcYbmtpjDw==",
+          "size": 26292108,
+          "published": "2026-11-28T14:04:27.147Z",
           "bundleId": "app.nexus.ios"
         }
       }
