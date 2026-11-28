@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-11-28T21:55:45.280Z",
+  "updated": "2026-11-28T22:06:50.880Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -88,8 +88,8 @@
       "color": "#8b5cf6",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/glance.png",
-      "version": "0.3.1",
-      "notes": "Black or purple picture: Glance restarts the picture by itself, plus Playback options > Fix picture. Player log for problems.",
+      "version": "0.3.2",
+      "notes": "Fix picture now uses a safe mode without the AI upscaler engine and with the simpler renderer, and remembers it on that PC.",
       "planned": [],
       "platforms": {
         "android": {
@@ -105,14 +105,14 @@
           "versionCode": 3000
         },
         "windows": {
-          "version": "0.3.1",
-          "file": "Glance-0.3.1-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.3.1/Glance-0.3.1-windows-x64-setup.exe.nxe",
+          "version": "0.3.2",
+          "file": "Glance-0.3.2-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.3.2/Glance-0.3.2-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "6dfe6470aeeb2d937f6278d84a74e30036cb2d3ee573cea190e23c8f778b323f",
-          "sig": "M8rCS4kQiaCPhhaX9MUjxSsT3dUWtrs/tLevHi0mAm+b1sI2+e6QTVivWUCE6Eaghz126993PV+NvRLqhe5KAA==",
-          "size": 61608949,
-          "published": "2026-11-28T21:47:01.082Z",
+          "sha256": "828f45278731799e7848160baf31b6bda2f602df6fac33618ad067bf2b9b085e",
+          "sig": "Tx2aKznwbqcKcwzGMGhhMRUPVImttLTecxshRG4uNw9wsvPemuhu95+Uy/Mfa55z6eILjTbHccVRBNfQXc0XCw==",
+          "size": 61609946,
+          "published": "2026-11-28T22:06:50.880Z",
           "exe": "glance-desktop.exe",
           "productName": "Glance"
         }
