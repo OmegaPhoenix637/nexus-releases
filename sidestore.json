@@ -17,12 +17,12 @@
       "tintColor": "8b5cf6",
       "versions": [
         {
-          "version": "0.1.11",
-          "buildVersion": "1011",
-          "date": "2026-11-28T14:04:27.147Z",
-          "localizedDescription": "Bijgewerkt: ZeroClip",
-          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.11/Nexus-0.1.11-ios.ipa",
-          "size": 26292108,
+          "version": "0.1.12",
+          "buildVersion": "1012",
+          "date": "2026-11-28T20:27:41.729Z",
+          "localizedDescription": "Bijgewerkt: Twincord",
+          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.12/Nexus-0.1.12-ios.ipa",
+          "size": 26315848,
           "minOSVersion": "17.0"
         }
       ],
