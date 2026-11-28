@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-11-28T21:47:01.082Z",
+  "updated": "2026-11-28T21:55:45.280Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -249,19 +249,19 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.1.3",
-      "notes": "Message pop-ups no longer cut off, GIF picker keeps loading previews, star GIFs on iPhone, Glance AirPlay to TV on iOS 27, ZeroClip fullscreen",
+      "version": "4.1.4",
+      "notes": "You can click again when someone quits Twincord while you watch their screen; Twincord leaves fullscreen when the call ends.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.1.3",
-          "file": "Twincord-4.1.3-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.1.3/Twincord-4.1.3-windows-x64-setup.exe.nxe",
+          "version": "4.1.4",
+          "file": "Twincord-4.1.4-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.1.4/Twincord-4.1.4-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "717b5c20137eecc2ef6f18b79ba6a3775616514c4edf06ef922d5dd67e96c56f",
-          "sig": "UbeRM0WukrCfRcJ8pcmN5rRu6hc7+5pHVqnqelHtRM7p8qeJHbT7C0CDgKGQ4JA7aYpP/ZhaBDjtvudem9ifCg==",
-          "size": 21552160,
-          "published": "2026-11-28T20:26:23.820Z",
+          "sha256": "a3e82ec6310d7bd479e958a4ee8b3134d1c877955a1b283141dad7e6370e76dd",
+          "sig": "KKnFquGGtS+l9UYt2pNdIhfj+13QMBzPi4vDyHtjBj3cpenGgztadlQzhjjg4OGKGc97y9cyY2aRj/hSCsy+Bw==",
+          "size": 21532873,
+          "published": "2026-11-28T21:55:45.280Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
