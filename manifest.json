@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-11-27T18:36:45.667Z",
+  "updated": "2026-11-28T13:57:54.632Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -212,24 +212,33 @@
       "color": "#ffc83d",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/zeroclip.png",
-      "version": "0.1.0",
-      "notes": "ZeroClip via Nexus",
-      "planned": [
-        "android",
-        "ios"
-      ],
+      "version": "0.2.0",
+      "notes": "Hotkeys werken nu ook in games die als administrator draaien (VALORANT): zet Settings > Hotkeys > Work in admin games aan. Nieuw: ZeroClip op je telefoon (Android en in de Nexus iPhone-app) met je cloud-clips.",
+      "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.1.0",
-          "file": "ZeroClip-0.1.0-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.1.0/ZeroClip-0.1.0-windows-x64-setup.exe.nxe",
+          "version": "0.2.0",
+          "file": "ZeroClip-0.2.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.2.0/ZeroClip-0.2.0-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "b4d6f1286b8af3e561a4f5d07c7493e2c89b23e3a087a6484d906182e1b19b6b",
-          "sig": "cGrkasdBmP9xc1Ng+vMGzLrFRoZ0wjqAVv4g2d4VgilpjGdvcpUohmiXD8sbMmH71k6JodmG0M0IHw++o9+sDg==",
-          "size": 55221120,
-          "published": "2026-11-23T17:41:25.103Z",
+          "sha256": "3da4244b74c64cce6a2364d3d796713d718d00b0975b83852c6dd41444b65e3d",
+          "sig": "R4ODrXDrJBI0orsABWrz+JSYE2WGj98AdiKpTtBWKRYv95LDJ4DPPIh9+axQ4YDvcJTJtNxw7kR993+e6bDXDw==",
+          "size": 55246805,
+          "published": "2026-11-28T13:57:54.632Z",
           "exe": "zeroclip.exe",
           "productName": "ZeroClip"
+        },
+        "android": {
+          "version": "0.2.0",
+          "file": "ZeroClip-0.2.0-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.2.0/ZeroClip-0.2.0-android.apk.nxe",
+          "encrypted": true,
+          "sha256": "afafc0d17601952836950b9e81d6a9ff45f7a4ebf8c99fc3816e80b48827708e",
+          "sig": "JAaw4sIiV/uqMyewhF63E+nur/udYUxNDTcHRG9z5CYs/8XLnMyUvQoA2B3ScjPPfxOEzA3ttMRQPI2HOnCDBw==",
+          "size": 5215254,
+          "published": "2026-11-28T13:57:54.632Z",
+          "package": "app.zeroclip.mobile",
+          "versionCode": 2000
         }
       }
     },
