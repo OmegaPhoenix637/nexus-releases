@@ -17,12 +17,12 @@
       "tintColor": "8b5cf6",
       "versions": [
         {
-          "version": "0.1.14",
-          "buildVersion": "1014",
-          "date": "2026-11-29T15:11:46.477Z",
-          "localizedDescription": "Glance: AirPlay video to the TV (the TV plays it itself, your phone is the remote), plus an AirPlay button in the player.",
-          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.14/Nexus-0.1.14-ios.ipa",
-          "size": 26335084,
+          "version": "0.1.15",
+          "buildVersion": "1015",
+          "date": "2026-11-29T15:21:35.554Z",
+          "localizedDescription": "Glance: copy the player log (Playback options) and a clear message when the TV doesn't play the AirPlay video.",
+          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.15/Nexus-0.1.15-ios.ipa",
+          "size": 26342161,
           "minOSVersion": "17.0"
         }
       ],
