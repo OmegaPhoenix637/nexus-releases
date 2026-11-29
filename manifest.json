@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-11-29T15:21:35.554Z",
+  "updated": "2026-11-29T15:36:01.127Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -12,8 +12,8 @@
       "color": "#8b5cf6",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
-      "version": "0.1.15",
-      "notes": "Glance: copy the player log (Playback options) and a clear message when the TV doesn't play the AirPlay video.",
+      "version": "0.1.16",
+      "notes": "Glance: during AirPlay a source your TV can play (1080p H.264) is picked by itself; 4K/HEVC/Dolby Vision doesn't play through a Samsung's AirPlay.",
       "planned": [],
       "platforms": {
         "windows": {
@@ -41,14 +41,14 @@
           "versionCode": 1006
         },
         "ios": {
-          "version": "0.1.15",
-          "file": "Nexus-0.1.15-ios.ipa",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.15/Nexus-0.1.15-ios.ipa",
+          "version": "0.1.16",
+          "file": "Nexus-0.1.16-ios.ipa",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.16/Nexus-0.1.16-ios.ipa",
           "encrypted": false,
-          "sha256": "507979ae0a0e2572540e811e6c086dd8ce29d2297c6ad07f00de4c4065ee5b5a",
-          "sig": "3ni58hWSbroLhXtlGQGxzmiBS6jUxBNmLx3B/0BpvsfdUMQEkKvjDmOVcjB72JL53S5Z7uKerXZDqxBrtalyCQ==",
-          "size": 26342161,
-          "published": "2026-11-29T15:21:35.554Z",
+          "sha256": "ddb679e949d613f87279295d2e890568aa0c5da8ac91d6e8273522327f60e0f6",
+          "sig": "u/qdTDZDgpQUlmKkvQ919GkaydttUdycD4A6vquTChsn+NdF/obTlTlcRkHCcgzYfTZBXdYJIE35BPxlDe7PAg==",
+          "size": 26354850,
+          "published": "2026-11-29T15:36:01.127Z",
           "bundleId": "app.nexus.ios"
         }
       }
