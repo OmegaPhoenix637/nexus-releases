@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-11-29T14:53:09.042Z",
+  "updated": "2026-11-29T15:11:46.477Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -12,8 +12,8 @@
       "color": "#8b5cf6",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
-      "version": "0.1.13",
-      "notes": "Bijgewerkt: Twincord",
+      "version": "0.1.14",
+      "notes": "Glance: AirPlay video to the TV (the TV plays it itself, your phone is the remote), plus an AirPlay button in the player.",
       "planned": [],
       "platforms": {
         "windows": {
@@ -41,14 +41,14 @@
           "versionCode": 1006
         },
         "ios": {
-          "version": "0.1.13",
-          "file": "Nexus-0.1.13-ios.ipa",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.13/Nexus-0.1.13-ios.ipa",
+          "version": "0.1.14",
+          "file": "Nexus-0.1.14-ios.ipa",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.14/Nexus-0.1.14-ios.ipa",
           "encrypted": false,
-          "sha256": "139d9c14384aa0718212c5f65bd901421e7d3b7584a2653ac01ea777c2a2f477",
-          "sig": "KQbCld5eyrOLowjKktR+y6iqYsq2dX8YhQxhIm59mkZunioHBo9+x/Cfg46pKT0d0g+bhI6YDCZ4IZm9277dDw==",
-          "size": 26328462,
-          "published": "2026-11-29T14:53:09.042Z",
+          "sha256": "51e4b9c8d4ff4c8a35372af2e0fb1d85575a40d2e168c78025a43a6718d02199",
+          "sig": "mKERE6KvN2+zLX6rDyhAlD6wAO9Ag4qPqBHudvgE/L1hOOuBoE1/yDUf+tt4TGcgHfunVtKy+BWWA9tanZhtBw==",
+          "size": 26335084,
+          "published": "2026-11-29T15:11:46.477Z",
           "bundleId": "app.nexus.ios"
         }
       }
