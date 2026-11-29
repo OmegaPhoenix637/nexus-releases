@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-11-29T14:51:43.731Z",
+  "updated": "2026-11-29T14:53:09.042Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -12,7 +12,7 @@
       "color": "#8b5cf6",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
-      "version": "0.1.12",
+      "version": "0.1.13",
       "notes": "Bijgewerkt: Twincord",
       "planned": [],
       "platforms": {
@@ -41,14 +41,14 @@
           "versionCode": 1006
         },
         "ios": {
-          "version": "0.1.12",
-          "file": "Nexus-0.1.12-ios.ipa",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.12/Nexus-0.1.12-ios.ipa",
+          "version": "0.1.13",
+          "file": "Nexus-0.1.13-ios.ipa",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.13/Nexus-0.1.13-ios.ipa",
           "encrypted": false,
-          "sha256": "0e24ce2e8b5a0f01742e3602f47d38f506b7b6ccbff934cc801bbf5026c44473",
-          "sig": "WU2uujOeuRKZqkwf0aQ/tYozvzayHew5tS4MZ1rB2G5BpiIVWYCBnDHK/KJmKUjG9XNzGOz54LTUpjrCEGhPDA==",
-          "size": 26315848,
-          "published": "2026-11-28T20:27:41.729Z",
+          "sha256": "139d9c14384aa0718212c5f65bd901421e7d3b7584a2653ac01ea777c2a2f477",
+          "sig": "KQbCld5eyrOLowjKktR+y6iqYsq2dX8YhQxhIm59mkZunioHBo9+x/Cfg46pKT0d0g+bhI6YDCZ4IZm9277dDw==",
+          "size": 26328462,
+          "published": "2026-11-29T14:53:09.042Z",
           "bundleId": "app.nexus.ios"
         }
       }
