@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-11-29T13:22:23.119Z",
+  "updated": "2026-11-29T14:51:43.731Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -249,33 +249,33 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.1.4",
-      "notes": "You can click again when someone quits Twincord while you watch their screen; Twincord leaves fullscreen when the call ends.",
+      "version": "4.1.5",
+      "notes": "Watch menu over the stream works, Esc leaves fullscreen, typed stream volume, watch bar top or bottom, camera bigger with a click, no freeze when the shared size changes, chat stays at the newest message, caller's picture, Twinnie call and screenshot use your chats, pop-ups stay on screen. Android camera 30 fps, iPhone chat while typing and ntfy setup.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.1.4",
-          "file": "Twincord-4.1.4-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.1.4/Twincord-4.1.4-windows-x64-setup.exe.nxe",
+          "version": "4.1.5",
+          "file": "Twincord-4.1.5-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.1.5/Twincord-4.1.5-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "a3e82ec6310d7bd479e958a4ee8b3134d1c877955a1b283141dad7e6370e76dd",
-          "sig": "KKnFquGGtS+l9UYt2pNdIhfj+13QMBzPi4vDyHtjBj3cpenGgztadlQzhjjg4OGKGc97y9cyY2aRj/hSCsy+Bw==",
-          "size": 21532873,
-          "published": "2026-11-28T21:55:45.280Z",
+          "sha256": "b883627a78404bbb0e32f4ab5ffe560785983a8070c1f39806b4e30987c29bc9",
+          "sig": "Cy3FpMjeG1J8fCPzbeAJJsuFkfMkMCNsr2ANmPspy5mMEmHLpkagfF+9tcz5sPpxXzRAsMWQQMkJJCZMa14vAg==",
+          "size": 21531334,
+          "published": "2026-11-29T14:51:43.731Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
         "android": {
-          "version": "4.1.2",
-          "file": "Twincord-4.1.2-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.1.2/Twincord-4.1.2-android.apk.nxe",
+          "version": "4.1.5",
+          "file": "Twincord-4.1.5-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.1.5/Twincord-4.1.5-android.apk.nxe",
           "encrypted": true,
-          "sha256": "6ddae0dae47192c6b29b83b37ba8c663d8c1299ba086874a309f0aa0d2a6e24d",
-          "sig": "lqPUc5fNXDsWcOjKFcqJ+FCQyHzMKqdLneAMIUgbGyLc3VOPnCH4SrI3nrcq3gxdtge664tC1avCBtsUOToyDA==",
+          "sha256": "2e858b49f899dcd635946fee3e7da01e6e023d7d52bdf9e28fe89b31082fe18d",
+          "sig": "Y1Cq8TeJY8yEM7tlJ+CXSNSJ1V7m12mEDo5PCKaLhmKONC63zXk+bDkMOPXyKJnFydfdks7R+/9fEWw1a3TpAw==",
           "size": 27612302,
-          "published": "2026-11-27T18:25:54.317Z",
+          "published": "2026-11-29T14:51:43.731Z",
           "package": "app.twincord.mobile",
-          "versionCode": 4001002
+          "versionCode": 4001005
         }
       }
     }
