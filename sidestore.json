@@ -17,12 +17,12 @@
       "tintColor": "8b5cf6",
       "versions": [
         {
-          "version": "0.1.16",
-          "buildVersion": "1016",
-          "date": "2026-11-29T15:36:01.127Z",
-          "localizedDescription": "Glance: during AirPlay a source your TV can play (1080p H.264) is picked by itself; 4K/HEVC/Dolby Vision doesn't play through a Samsung's AirPlay.",
-          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.16/Nexus-0.1.16-ios.ipa",
-          "size": 26354850,
+          "version": "0.1.17",
+          "buildVersion": "1017",
+          "date": "2026-11-29T15:42:12.688Z",
+          "localizedDescription": "Glance AirPlay: first another audio track (picture stays 4K), then a source with Dolby Digital/AAC sound, 1080p H.264 only as the last step.",
+          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.17/Nexus-0.1.17-ios.ipa",
+          "size": 26360311,
           "minOSVersion": "17.0"
         }
       ],

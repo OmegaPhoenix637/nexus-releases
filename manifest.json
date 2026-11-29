@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-11-29T15:36:01.127Z",
+  "updated": "2026-11-29T15:42:12.688Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -12,8 +12,8 @@
       "color": "#8b5cf6",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
-      "version": "0.1.16",
-      "notes": "Glance: during AirPlay a source your TV can play (1080p H.264) is picked by itself; 4K/HEVC/Dolby Vision doesn't play through a Samsung's AirPlay.",
+      "version": "0.1.17",
+      "notes": "Glance AirPlay: first another audio track (picture stays 4K), then a source with Dolby Digital/AAC sound, 1080p H.264 only as the last step.",
       "planned": [],
       "platforms": {
         "windows": {
@@ -41,14 +41,14 @@
           "versionCode": 1006
         },
         "ios": {
-          "version": "0.1.16",
-          "file": "Nexus-0.1.16-ios.ipa",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.16/Nexus-0.1.16-ios.ipa",
+          "version": "0.1.17",
+          "file": "Nexus-0.1.17-ios.ipa",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.17/Nexus-0.1.17-ios.ipa",
           "encrypted": false,
-          "sha256": "ddb679e949d613f87279295d2e890568aa0c5da8ac91d6e8273522327f60e0f6",
-          "sig": "u/qdTDZDgpQUlmKkvQ919GkaydttUdycD4A6vquTChsn+NdF/obTlTlcRkHCcgzYfTZBXdYJIE35BPxlDe7PAg==",
-          "size": 26354850,
-          "published": "2026-11-29T15:36:01.127Z",
+          "sha256": "719b32fcb99e9ffbb8b9a256a2a18d65b8d3786af3d515598de0345e8fb462f8",
+          "sig": "8eRjvWeJOcLOg3w1HkfZNQm9SDTOfr9sLBcNUqANgDa/+eDAVs7SkRohYIKjuhfGf5URYXPUyaTuBnlbeQBRAg==",
+          "size": 26360311,
+          "published": "2026-11-29T15:42:12.688Z",
           "bundleId": "app.nexus.ios"
         }
       }
