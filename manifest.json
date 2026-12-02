@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-02T10:29:08.126Z",
+  "updated": "2026-12-02T10:34:16.095Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -12,8 +12,8 @@
       "color": "#8b5cf6",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
-      "version": "0.1.17",
-      "notes": "Glance AirPlay: first another audio track (picture stays 4K), then a source with Dolby Digital/AAC sound, 1080p H.264 only as the last step.",
+      "version": "0.1.18",
+      "notes": "Bijgewerkt: Glance",
       "planned": [],
       "platforms": {
         "windows": {
@@ -41,14 +41,14 @@
           "versionCode": 1006
         },
         "ios": {
-          "version": "0.1.17",
-          "file": "Nexus-0.1.17-ios.ipa",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.17/Nexus-0.1.17-ios.ipa",
+          "version": "0.1.18",
+          "file": "Nexus-0.1.18-ios.ipa",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.18/Nexus-0.1.18-ios.ipa",
           "encrypted": false,
-          "sha256": "719b32fcb99e9ffbb8b9a256a2a18d65b8d3786af3d515598de0345e8fb462f8",
-          "sig": "8eRjvWeJOcLOg3w1HkfZNQm9SDTOfr9sLBcNUqANgDa/+eDAVs7SkRohYIKjuhfGf5URYXPUyaTuBnlbeQBRAg==",
-          "size": 26360311,
-          "published": "2026-11-29T15:42:12.688Z",
+          "sha256": "8fc23a6809ac323fb02e41429d53578abd9d6aa45e7bbb987c03b39689687a15",
+          "sig": "fazZ9nrGL477C5q8/8XL9C7UXYVWbwzEY/3OxKm/EDq7TqUcTibRi4PjC4YvWr+1PIAsM7v/xEjBhTUqtibxDQ==",
+          "size": 26449996,
+          "published": "2026-12-02T10:34:16.095Z",
           "bundleId": "app.nexus.ios"
         }
       }
