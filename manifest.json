@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-02T17:14:04.742Z",
+  "updated": "2026-12-02T17:27:06.176Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -184,19 +184,19 @@
       "color": "#ffc83d",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/zeroclip.png",
-      "version": "0.2.1",
-      "notes": "Clips play fullscreen (PC window, Android button, iPhone player)",
+      "version": "0.3.0",
+      "notes": "AV1 (RTX 40/50, kleinere bestanden; op oudere kaarten automatisch HEVC). Fix: een clip kon soms minuten lang worden terwijl hij op 30 s stond (audio liep voor op het beeld).",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.2.1",
-          "file": "ZeroClip-0.2.1-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.2.1/ZeroClip-0.2.1-windows-x64-setup.exe.nxe",
+          "version": "0.3.0",
+          "file": "ZeroClip-0.3.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.3.0/ZeroClip-0.3.0-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "a881458cde309c276d244938671c13abc12c5bce360bd7b3091bd0c3f26204ee",
-          "sig": "Flflp1szDfrlwf7E5ggyiAlljKWiDTjiaYup5nHQMS4DHvuJKT5OfRajOAp/H/hyzgOOryZkqMAhmP4LJv3dAw==",
-          "size": 55248072,
-          "published": "2026-11-28T20:34:02.821Z",
+          "sha256": "d4d08adc92d332f455dee5289e8790ffba629615da960fea5632123baf759801",
+          "sig": "9uMXHs/bwlnMeXkitmSdoF/5bL5rliSm9j8E4bV/JNmzYb/VQ65zExB9JqYCW7wAQV8g6eFHeRYAD7vF6bB6BQ==",
+          "size": 55250112,
+          "published": "2026-12-02T17:27:06.176Z",
           "exe": "zeroclip.exe",
           "productName": "ZeroClip"
         },
