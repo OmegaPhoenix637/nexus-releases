@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-02T10:34:16.095Z",
+  "updated": "2026-12-02T16:32:51.727Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -221,19 +221,19 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.1.5",
-      "notes": "Watch menu over the stream works, Esc leaves fullscreen, typed stream volume, watch bar top or bottom, camera bigger with a click, no freeze when the shared size changes, chat stays at the newest message, caller's picture, Twinnie call and screenshot use your chats, pop-ups stay on screen. Android camera 30 fps, iPhone chat while typing and ntfy setup.",
+      "version": "4.2.0",
+      "notes": "@mentions (alleen wie getagd is krijgt een melding), linkvoorbeelden, instelbare tijd voordat je telefoon meldingen krijgt, geen plopjes in het geluid bij een drukke pc, duidelijk LIVE als je deelt, venster delen met alleen dat app-geluid, menu's sluiten bij Alt+Tab, meldingen nooit meer half, minder valse Twinnie-wakes, nieuwe achtergronden en animaties. Telefoon: onbeperkt terugscrollen, stem-instellingen met ruisonderdrukking en push-to-talk, iPhone video's uit Foto's.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.1.5",
-          "file": "Twincord-4.1.5-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.1.5/Twincord-4.1.5-windows-x64-setup.exe.nxe",
+          "version": "4.2.0",
+          "file": "Twincord-4.2.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.2.0/Twincord-4.2.0-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "b883627a78404bbb0e32f4ab5ffe560785983a8070c1f39806b4e30987c29bc9",
-          "sig": "Cy3FpMjeG1J8fCPzbeAJJsuFkfMkMCNsr2ANmPspy5mMEmHLpkagfF+9tcz5sPpxXzRAsMWQQMkJJCZMa14vAg==",
-          "size": 21531334,
-          "published": "2026-11-29T14:51:43.731Z",
+          "sha256": "6b3977b71edfe7fa47f3f35239ae16379069444198244b39335ad33244f859fa",
+          "sig": "xQ6mks5KkrouXNiwV8SuxRx5uNbJDD6EBaZLJoHG/3ia8WKxzOVh2qfA/ePE7B7n5RyZ2T/SeRIwRAfz2QV6Cg==",
+          "size": 21653928,
+          "published": "2026-12-02T16:32:51.727Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
