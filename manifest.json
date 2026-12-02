@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-02T16:32:51.727Z",
+  "updated": "2026-12-02T16:44:26.580Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -222,7 +222,7 @@
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
       "version": "4.2.0",
-      "notes": "@mentions (alleen wie getagd is krijgt een melding), linkvoorbeelden, instelbare tijd voordat je telefoon meldingen krijgt, geen plopjes in het geluid bij een drukke pc, duidelijk LIVE als je deelt, venster delen met alleen dat app-geluid, menu's sluiten bij Alt+Tab, meldingen nooit meer half, minder valse Twinnie-wakes, nieuwe achtergronden en animaties. Telefoon: onbeperkt terugscrollen, stem-instellingen met ruisonderdrukking en push-to-talk, iPhone video's uit Foto's.",
+      "notes": "Twincord 4.2.0 voor Android en iPhone: linkvoorbeelden, onbeperkt terugscrollen, stem-instellingen met ruisonderdrukking en push-to-talk, iPhone video's uit Foto's.",
       "planned": [],
       "platforms": {
         "windows": {
@@ -238,16 +238,16 @@
           "productName": "Twincord"
         },
         "android": {
-          "version": "4.1.5",
-          "file": "Twincord-4.1.5-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.1.5/Twincord-4.1.5-android.apk.nxe",
+          "version": "4.2.0",
+          "file": "Twincord-4.2.0-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.2.0/Twincord-4.2.0-android.apk.nxe",
           "encrypted": true,
-          "sha256": "2e858b49f899dcd635946fee3e7da01e6e023d7d52bdf9e28fe89b31082fe18d",
-          "sig": "Y1Cq8TeJY8yEM7tlJ+CXSNSJ1V7m12mEDo5PCKaLhmKONC63zXk+bDkMOPXyKJnFydfdks7R+/9fEWw1a3TpAw==",
-          "size": 27612302,
-          "published": "2026-11-29T14:51:43.731Z",
+          "sha256": "a5c677ec9d9038f7d1b835a08e03c27fd8d3ca7e94e38462ac2185294d3b9a76",
+          "sig": "Hn/UNcTav14SVA4d1D6pP6Usybo4ReQZCWL0tOibkym6omEgYuljX0VaSLoDHWh4BuvVJbQQuP4mTpOAP17KDg==",
+          "size": 27714702,
+          "published": "2026-12-02T16:44:26.580Z",
           "package": "app.twincord.mobile",
-          "versionCode": 4001005
+          "versionCode": 4002000
         }
       }
     }
