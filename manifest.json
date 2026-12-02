@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-11-29T15:42:12.688Z",
+  "updated": "2026-12-02T10:29:08.126Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -53,34 +53,6 @@
         }
       }
     },
-    "velox": {
-      "id": "velox",
-      "name": "Velox",
-      "tagline": "Fast, clean YouTube without the noise",
-      "color": "#ff3d6e",
-      "mode": "exclusive",
-      "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/velox.png",
-      "version": "0.1.2",
-      "notes": "Versleutelde download (alleen via Nexus)",
-      "planned": [
-        "android",
-        "ios"
-      ],
-      "platforms": {
-        "windows": {
-          "version": "0.1.2",
-          "file": "Velox-0.1.2-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/velox-v0.1.2/Velox-0.1.2-windows-x64-setup.exe.nxe",
-          "encrypted": true,
-          "sha256": "9425a150f4dbb1c92e88405db8044485683ad91a3388204d1105b5c660b0e329",
-          "sig": "qdlc5/9nUWPR2z+rRcGYxxMfyM6FzloEgCFTZQVXuEHd5lQE33QDe764vlE9E7E5cMMpFv/BeiTsqjtYGTaCAA==",
-          "size": 4713849,
-          "published": "2026-11-23T16:44:44.202Z",
-          "exe": "velox.exe",
-          "productName": "Velox"
-        }
-      }
-    },
     "glance": {
       "id": "glance",
       "name": "Glance",
@@ -88,8 +60,8 @@
       "color": "#8b5cf6",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/glance.png",
-      "version": "0.3.4",
-      "notes": "AI upscaler works on desktop NVIDIA cards (no more black picture): it now uses the same Direct3D path as normal playback there.",
+      "version": "0.3.5",
+      "notes": "Windows: Glance opent meteen in volledig scherm (uit te zetten in Instellingen > Weergave). iPhone: AirPlay naar Samsung/LG-tv's zet het geluid om naar AAC (beeld blijft gelijk) en onthoudt per tv wat werkt.",
       "planned": [],
       "platforms": {
         "android": {
@@ -105,14 +77,14 @@
           "versionCode": 3000
         },
         "windows": {
-          "version": "0.3.4",
-          "file": "Glance-0.3.4-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.3.4/Glance-0.3.4-windows-x64-setup.exe.nxe",
+          "version": "0.3.5",
+          "file": "Glance-0.3.5-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.3.5/Glance-0.3.5-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "1b0494f094ed128d61e2e67758ddb6278df157b5839536b5e91f42aed28e3c96",
-          "sig": "iMoAO4UFwutQaopG57bsgGQXumc2iG2r5dhkL65Y3vXeLMz1Kh8q4KPhCnER1ZdlVnI8YAhSmCsh4atGbvfIDA==",
-          "size": 61613087,
-          "published": "2026-11-29T13:22:23.119Z",
+          "sha256": "dcad2fc2159b28045da2cd9f24c0845de9a2d93a3dcc96d2b74ed1c3e99c68f9",
+          "sig": "vQ5vQhpsu/WhrugZJPzYbhJfxINhndaTB641NqOGzEkWE+IuZK21CcH9yEJh3bd9ggw2CIjOoYmNHoYQcFO5Bw==",
+          "size": 61608473,
+          "published": "2026-12-02T10:29:08.126Z",
           "exe": "glance-desktop.exe",
           "productName": "Glance"
         }
