@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-03T08:37:06.303Z",
+  "updated": "2026-12-03T09:26:44.123Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -134,33 +134,33 @@
       "color": "#ff8a3d",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/plated.png",
-      "version": "0.2.0",
-      "notes": "Alle 22 levels (nieuw: 11 t/m 22, van Mesvaardigheden II tot Master Chef met een driegangen-eindproef) en 11 zijpaden (nieuw: Soepen, Barbecue, Patisserie, Groenten, Vis & schaaldieren, Brood & deeg, Kruiden & specerijen, Wereldkeuken III). Gerechten delen: vriendcode, recept sturen of aanraden, inbox. Boodschappen: per winkel alles zoeken en de lijst kopiëren voor de app (Jumbo, Plus, Aldi, ...). Eerste Android-versie via de Hub.",
+      "version": "0.2.1",
+      "notes": "Bereidingsstappen schalen mee als je het aantal personen aanpast (ook in de kookmodus). Prijzen van Jumbo, Plus, Dirk, DekaMarkt, Hoogvliet, Spar, Vomar en Poiesz (dagelijkse open prijslijst van Checkjebon.nl, zonder aanbiedingen); vergelijken gebruikt je eigen winkels.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.2.0",
-          "file": "Plated-0.2.0-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/plated-v0.2.0/Plated-0.2.0-windows-x64-setup.exe.nxe",
+          "version": "0.2.1",
+          "file": "Plated-0.2.1-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/plated-v0.2.1/Plated-0.2.1-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "02abffd9b861fa8fcbaf8372bc75f6ddcc5a068c279ec9345026d96bc32954bb",
-          "sig": "BWHGPIAWWdPU8d4oGA6a8zJeLRvI5sjhEKNbm7iiWl+4VtoQUMeXXBu5DK1oEy5zZJ6qaNfisH9SIIxqkGn0CQ==",
-          "size": 6140629,
-          "published": "2026-12-02T20:07:34.940Z",
+          "sha256": "ca5914018e29318c23d3b0d076c99ce61a5f50fe6de1364fe8942977c4f05509",
+          "sig": "JSA8b3yFvMSOR0Dmag1qtYjX1UAyyBYDFmuUn+y8o5A3ZegEtycmqtxMQuKVpv3Cm8YatYEoRTK63IKeuQ6aAQ==",
+          "size": 6166689,
+          "published": "2026-12-03T09:26:44.123Z",
           "exe": "plated.exe",
           "productName": "Plated"
         },
         "android": {
-          "version": "0.2.0",
-          "file": "Plated-0.2.0-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/plated-v0.2.0/Plated-0.2.0-android.apk.nxe",
+          "version": "0.2.1",
+          "file": "Plated-0.2.1-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/plated-v0.2.1/Plated-0.2.1-android.apk.nxe",
           "encrypted": true,
-          "sha256": "4b0d58cde5f6389d32c7e2dac82681ee10006c243605e2a84712b592c43524de",
-          "sig": "/PowPxTBKkoquAZ/q3dcq8XkOanbMpqMhjjGGchHnmPG3adph8NZp9tqFDaJkyOTnfdotlNMCCBmD/rq28YkDw==",
-          "size": 18780627,
-          "published": "2026-12-02T20:07:34.940Z",
+          "sha256": "d086df8692fe37dbf432745c6ac97f2a35679b8b9f27ad734c3eda27b28177df",
+          "sig": "DVV00KYFpar17ThFCQEfhhHFiMi9++2DoI62HpvDa93pye8RyhuAErKcgYl7fx8S6mjbiHxDvZLv9PATu1xEBQ==",
+          "size": 18844371,
+          "published": "2026-12-03T09:26:44.123Z",
           "package": "app.plated.desktop",
-          "versionCode": 2000
+          "versionCode": 2001
         }
       }
     },
