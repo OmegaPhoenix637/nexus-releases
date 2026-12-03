@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-03T10:15:39.790Z",
+  "updated": "2026-12-03T10:20:24.870Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -12,8 +12,8 @@
       "color": "#8b5cf6",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
-      "version": "0.1.20",
-      "notes": "Bijgewerkt: Plated",
+      "version": "0.1.21",
+      "notes": "Bijgewerkt: Trace",
       "planned": [],
       "platforms": {
         "windows": {
@@ -41,14 +41,14 @@
           "versionCode": 1006
         },
         "ios": {
-          "version": "0.1.20",
-          "file": "Nexus-0.1.20-ios.ipa",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.20/Nexus-0.1.20-ios.ipa",
+          "version": "0.1.21",
+          "file": "Nexus-0.1.21-ios.ipa",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.21/Nexus-0.1.21-ios.ipa",
           "encrypted": false,
-          "sha256": "7271b8b404ee7483303f825296988a3db3030a530c005c9bc812cd1a3a5203fb",
-          "sig": "nEm9NjxPHhJ5D1lQU/Lwkk6Hqnmy+VXfjEbum9rM/f5DsboqCj1bQmUTnz2stT4lyRaJQyCIKQRPMQzHiIalBA==",
-          "size": 26802291,
-          "published": "2026-12-03T09:31:30.624Z",
+          "sha256": "9d90c3933b9836fa57b870c255f3c865da8db8195bfd0475a24fc4f679933e28",
+          "sig": "VwqaNVtG8L+RX9Qev/fnT3su3+wgrtlBmDR+kvp2lzf1ScRPr0kbdrA3ofhKLBT4TpvRDSfvMkvWfQCs+ARnBA==",
+          "size": 26810427,
+          "published": "2026-12-03T10:20:24.870Z",
           "bundleId": "app.nexus.ios"
         }
       }
