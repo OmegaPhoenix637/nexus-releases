@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-03T10:20:24.870Z",
+  "updated": "2026-12-03T10:39:13.468Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -233,8 +233,8 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.2.0",
-      "notes": "Twincord 4.2.0 voor Android en iPhone: linkvoorbeelden, onbeperkt terugscrollen, stem-instellingen met ruisonderdrukking en push-to-talk, iPhone video's uit Foto's.",
+      "version": "4.2.1",
+      "notes": "Telefoons krijgen nu echt meldingen van berichten: de server weigerde eerder het push-adres van je telefoon. De testknop op de iPhone meldt nu ook als de server je telefoon niet kent.",
       "planned": [],
       "platforms": {
         "windows": {
@@ -250,16 +250,16 @@
           "productName": "Twincord"
         },
         "android": {
-          "version": "4.2.0",
-          "file": "Twincord-4.2.0-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.2.0/Twincord-4.2.0-android.apk.nxe",
+          "version": "4.2.1",
+          "file": "Twincord-4.2.1-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.2.1/Twincord-4.2.1-android.apk.nxe",
           "encrypted": true,
-          "sha256": "a5c677ec9d9038f7d1b835a08e03c27fd8d3ca7e94e38462ac2185294d3b9a76",
-          "sig": "Hn/UNcTav14SVA4d1D6pP6Usybo4ReQZCWL0tOibkym6omEgYuljX0VaSLoDHWh4BuvVJbQQuP4mTpOAP17KDg==",
+          "sha256": "f996b535867dad9466a99b77a89101a3e4ab4bf677554525b8968e582525dd78",
+          "sig": "maRV6/8FQIlBj8VSHNoYTG9G4+Ub8uG6p4Y7gTNjCgVSQ3V2ZjQkugIF81DTVyDPk35W90Y7+nlLOT5XNqTOBg==",
           "size": 27714702,
-          "published": "2026-12-02T16:44:26.580Z",
+          "published": "2026-12-03T10:39:13.468Z",
           "package": "app.twincord.mobile",
-          "versionCode": 4002000
+          "versionCode": 4002001
         }
       }
     }
