@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-03T09:31:30.624Z",
+  "updated": "2026-12-03T10:15:39.790Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -97,31 +97,31 @@
       "color": "#22d3ee",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/trace.png",
-      "version": "0.2.1",
-      "notes": "Trace via Nexus",
+      "version": "0.2.2",
+      "notes": "Sync: nooit meer oudere conflict-versies. De iPhone vindt zijn vault terug na een update, oude versies worden herkend, notes worden altijd samengevoegd en bestaande conflict-kopieën worden vanzelf teruggezet in hun note. Een bug die op de pc soms de nieuwste versie wegzette is opgelost. Afbeeldingen tellen niet meer als link.",
       "planned": [],
       "platforms": {
         "android": {
-          "version": "0.2.0",
-          "file": "Trace-0.2.0-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/trace-v0.2.0/Trace-0.2.0-android.apk.nxe",
+          "version": "0.2.2",
+          "file": "Trace-0.2.2-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/trace-v0.2.2/Trace-0.2.2-android.apk.nxe",
           "encrypted": true,
-          "sha256": "d4dfdaa4fd8c3cd940ce3464ab5e27e79563ed4ade17440bbc0ca71ce3f4f98d",
-          "sig": "D72udMZdqrUxoKLvWYOgVfQLnJTjRTFtFlCBfNF+dx0q8wEdZeccD4lnaqal6chW2eDfSj5aTjNYWN5KC2a5Dw==",
-          "size": 22683478,
-          "published": "2026-11-23T16:54:56.455Z",
+          "sha256": "52676a64c21446b4932c6856ba605626f1060c78ed4a5d78773c266b88174f63",
+          "sig": "jEV0lIQkgK4YsJmHwYPwrKEXktrd9wZfidHm4uwN1PueDVYc8ViqPqxd05L4+kt8Zpqxv4s7Jhoit4a4sLKrCw==",
+          "size": 22699862,
+          "published": "2026-12-03T10:15:39.790Z",
           "package": "app.trace.desktop",
-          "versionCode": 2000
+          "versionCode": 2002
         },
         "windows": {
-          "version": "0.2.1",
-          "file": "Trace-0.2.1-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/trace-v0.2.1/Trace-0.2.1-windows-x64-setup.exe.nxe",
+          "version": "0.2.2",
+          "file": "Trace-0.2.2-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/trace-v0.2.2/Trace-0.2.2-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "6edef3e2e181a2ec36548d61610d25f43ece6375824f41fea36cdf9a7f83ceaa",
-          "sig": "y2/E5TdmoBgf1ftAAlI74tU81jGtjox+88HQAZC1Q3gwM27opAS4cszWYsnGK0C0UdC04oWtuu97zbu5w2i0Bg==",
-          "size": 9252925,
-          "published": "2026-11-23T17:31:47.799Z",
+          "sha256": "b53e945433b3ec590750b0bd425754a3c101ac27f0249628ae29b99af7933b80",
+          "sig": "DMNMnJj0QkkpZG7+Oav6PMThaPgfLkh2n9YE+5nX6ljBwSVKv11SSS/cHM7sFdjoPfRLZxgdCL0Rn8hKwGDiBQ==",
+          "size": 9265595,
+          "published": "2026-12-03T10:15:39.790Z",
           "exe": "trace-desktop.exe",
           "productName": "Trace"
         }
