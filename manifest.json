@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-07T17:08:10.053Z",
+  "updated": "2026-12-07T19:01:31.314Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -233,19 +233,19 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.3.1",
-      "notes": "Twinnie works with only the AI speech (no speech pack needed), Teach my voice right away.",
+      "version": "4.3.2",
+      "notes": "Twinnie hears the whole Hey Twin before the AI checks it (far fewer misses), Teach my voice shows all 12 steps and pauses Twinnie while you record",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.3.1",
-          "file": "Twincord-4.3.1-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.3.1/Twincord-4.3.1-windows-x64-setup.exe.nxe",
+          "version": "4.3.2",
+          "file": "Twincord-4.3.2-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.3.2/Twincord-4.3.2-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "af24b990af75df6fc7801d2d90d8a9a0ac028b0dfda00e10bfc716508d66ec7e",
-          "sig": "VLXcACq6LzeH81klNbr0IUI5IDfhSvUxsOJayfpPGMT3PZMsZE6TjcK+67IHg13TLM3d80UHnNghLW2KkyH8Aw==",
-          "size": 21777740,
-          "published": "2026-12-07T17:08:10.053Z",
+          "sha256": "2e0c489a8d886e427932f2aaf5ca96cc827645de3ec1346a2205a3339074353d",
+          "sig": "IW0+xljG5vyBtCIG34s6wlXBwfKXHDahAea5NvOZyEj2uU4XWThOXszxukc1w8lHn1gXSFXisLhx/MCR3xv3Dg==",
+          "size": 21813943,
+          "published": "2026-12-07T19:01:31.314Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
