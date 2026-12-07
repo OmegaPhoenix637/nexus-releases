@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-07T15:50:09.142Z",
+  "updated": "2026-12-07T15:55:38.463Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -196,8 +196,8 @@
       "color": "#ffc83d",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/zeroclip.png",
-      "version": "0.3.1",
-      "notes": "Fix: wisselde een game van resolutie (bijv. naar 4K) terwijl ZeroClip opnam, dan werd de clip 1080p met alleen het kwart linksboven. Nu schaalt hij het hele beeld meteen en herstart de buffer op de nieuwe resolutie, dus 4K blijft 4K. Cloud: altijd de opgenomen resolutie, 4K iets sterker gecomprimeerd zonder zichtbaar verschil.",
+      "version": "0.3.2",
+      "notes": "Clips hernoemen (potlood bij je eigen clips) en zoeken op naam, game of eigenaar.",
       "planned": [],
       "platforms": {
         "windows": {
@@ -213,16 +213,16 @@
           "productName": "ZeroClip"
         },
         "android": {
-          "version": "0.2.1",
-          "file": "ZeroClip-0.2.1-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.2.1/ZeroClip-0.2.1-android.apk.nxe",
+          "version": "0.3.2",
+          "file": "ZeroClip-0.3.2-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.3.2/ZeroClip-0.3.2-android.apk.nxe",
           "encrypted": true,
-          "sha256": "0a59dd9e6daaf35c0e29afc640b70bab360b304465acba5fcd40487a97e8076f",
-          "sig": "Y/Z8aAALsZ2YHnaYDayasFi3knlH9KMiC9D2r8u72EH0/sq9/kvEqFAf8ggm54VYZqvTeYkE42lSILuZKp1eAQ==",
+          "sha256": "cf7d27035ca87f8d71fbfcf866ea5b17f1529e90d5af26a2c27998e16441dde9",
+          "sig": "8HJPpl25+KKL3rq/krY3Sat/MIw0ZMBwvABM/Umi1sKDXcVnIRKUze8pZ17o1KZtogeS4XG3X0ypxGjP7GwUAQ==",
           "size": 5231642,
-          "published": "2026-11-28T20:34:02.821Z",
+          "published": "2026-12-07T15:55:38.463Z",
           "package": "app.zeroclip.mobile",
-          "versionCode": 2001
+          "versionCode": 3002
         }
       }
     },
