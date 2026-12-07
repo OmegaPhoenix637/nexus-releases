@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-07T15:55:38.463Z",
+  "updated": "2026-12-07T16:49:28.490Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -233,33 +233,33 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.2.2",
-      "notes": "PCs opnieuw koppelen vanuit de chat (Connect PCs), springen naar pins houdt je daar, chat begint onderaan op telefoons, foto maken en sturen, controller telt als actief, betere wekwoordtraining",
+      "version": "4.3.0",
+      "notes": "Twinnie with AI speech (Whisper): hears Hey Twin far better, learns your mic, commands as free speech. Phones: paste an image in a chat.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.2.2",
-          "file": "Twincord-4.2.2-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.2.2/Twincord-4.2.2-windows-x64-setup.exe.nxe",
+          "version": "4.3.0",
+          "file": "Twincord-4.3.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.3.0/Twincord-4.3.0-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "ba7679501be51150b750dff00ecebe1a07b9024ac3c9fa590dbb3fbf6a670d9e",
-          "sig": "krczQhgac7OcpjmN0qT480Y36UUfVL9ceZ2XHsqlFs/bUuRYgesW/PJl4723lQ7aFxKuee1UUS8I9xqpDBBXCw==",
-          "size": 21703907,
-          "published": "2026-12-07T15:23:02.658Z",
+          "sha256": "932f87c488d5066f5c1e6a72ffb905c0a1f44f38f237566244b28675bae176a2",
+          "sig": "sA1zdSJD5hwVav7VkqzAINt9H6OYBDGEJFND9XP40yyW95/fhQ+NaPxP1sSxf8UMu7wFDOQkjX+pctRqVbBKCg==",
+          "size": 21780196,
+          "published": "2026-12-07T16:49:28.490Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
         "android": {
-          "version": "4.2.2",
-          "file": "Twincord-4.2.2-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.2.2/Twincord-4.2.2-android.apk.nxe",
+          "version": "4.3.0",
+          "file": "Twincord-4.3.0-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.3.0/Twincord-4.3.0-android.apk.nxe",
           "encrypted": true,
-          "sha256": "0467eca89b713d0c8db66bf6aab1b2b21a52107e9f467afc4d65e0330d595c3a",
-          "sig": "u3obj43mRPEDzEjF8xoeN3XiQ/ti6CjpcSvRRDALcxs8dRRzs16EfUO0K52qD2vx4HCfeLeeQDJikA+ug6Z+Ag==",
+          "sha256": "17393424bbeeda160b20befbe2afaf5332593681d7d2f54daf67f50220110137",
+          "sig": "Xjoi95kOdDp8zlDYyTmhYzlVF1/15+Clt0KKIjWKd38ZI2XhD4Ei1j+BxiE+Yq90ZYfJTfFuLrjXFzz41/yrDA==",
           "size": 27714702,
-          "published": "2026-12-07T15:23:02.658Z",
+          "published": "2026-12-07T16:49:28.490Z",
           "package": "app.twincord.mobile",
-          "versionCode": 4002002
+          "versionCode": 4003000
         }
       }
     }
