@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-07T15:23:02.658Z",
+  "updated": "2026-12-07T15:43:26.668Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -12,8 +12,8 @@
       "color": "#8b5cf6",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
-      "version": "0.1.23",
-      "notes": "Wisselen tussen apps met een veeg vanaf de rechterrand. Glance: ondertitelstijl per account en per film/serie (ook AirPlay), gelijkzetten van geluid en ondertitels bovenaan, geluidstype zichtbaar, betere bronkeuze per taal, Meer-pagina springt niet meer. Trace: veel gebruiksvriendelijker met overzichten, plan, mindmap-gereedschap en documentbeheer. ZeroClip: clips hernoemen en zoeken, volledig scherm pauzeert niet meer. Plated: timer met alarmgeluid.",
+      "version": "0.1.24",
+      "notes": "Wisselveeg werkt altijd aan jouw rechterkant, ook als je de telefoon dwars houdt; de strook draait mee en past op kleine schermen. App-iconen zonder dubbele randen. Plated: geen per ongeluk gestarte timer van 1 minuut meer (Stop op het alarm zet de timer echt uit).",
       "planned": [],
       "platforms": {
         "windows": {
@@ -41,14 +41,14 @@
           "versionCode": 1006
         },
         "ios": {
-          "version": "0.1.23",
-          "file": "Nexus-0.1.23-ios.ipa",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.23/Nexus-0.1.23-ios.ipa",
+          "version": "0.1.24",
+          "file": "Nexus-0.1.24-ios.ipa",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.24/Nexus-0.1.24-ios.ipa",
           "encrypted": false,
-          "sha256": "09481b2f9b03d9bb1d8e2cb80069effccf499ce4438b2573c5bec11118de5791",
-          "sig": "MWwYdOLTJE6gsbbR0Hj3D7XLgKz4yoPS/36HQ4s06PN9r8GpEVnktJWMMvJDXIPvc1eFo7VkQ7D0Oaj/ErDfBg==",
-          "size": 27482551,
-          "published": "2026-12-07T15:11:04.442Z",
+          "sha256": "bbb6f5f344d6657c3bfaa58b7babc9654e7ff6360def629b31a621ace9ee3285",
+          "sig": "0UYQ9UU28Ov10cmKES1SqmfmeEu9Nh6ji3XTILBTh5uEQSH/pb9roBgb70G/4LE1Fr75eSkjc4UjxRb7xICmAg==",
+          "size": 27516637,
+          "published": "2026-12-07T15:43:26.668Z",
           "bundleId": "app.nexus.ios"
         }
       }
