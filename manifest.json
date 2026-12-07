@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-07T19:01:31.314Z",
+  "updated": "2026-12-07T19:11:10.896Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -196,19 +196,19 @@
       "color": "#ffc83d",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/zeroclip.png",
-      "version": "0.3.2",
-      "notes": "Clips hernoemen (potlood bij je eigen clips) en zoeken op naam, game of eigenaar.",
+      "version": "0.3.3",
+      "notes": "Starts with Windows again (also when an old startup entry pointed elsewhere), so games like VALORANT are clipped in the background without opening ZeroClip; rename clips; one capture start per game",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.3.1",
-          "file": "ZeroClip-0.3.1-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.3.1/ZeroClip-0.3.1-windows-x64-setup.exe.nxe",
+          "version": "0.3.3",
+          "file": "ZeroClip-0.3.3-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.3.3/ZeroClip-0.3.3-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "4fdd2755c4938b83b3be4c1610c823d8e5258bd84b9d8171c49c11b437650e6b",
-          "sig": "vdekwcWCjmeONZPiVGE058ezTsr8hBKdhrb7u2yMbB+n33HQS1/FAqOIFuOlK7B0V93AOVUYQgtKNhhKulSTAg==",
-          "size": 55245389,
-          "published": "2026-12-02T21:28:16.355Z",
+          "sha256": "28d91a94a42315a95fb36490eceb0016148bf1f6fbcd397b2a837c1901018999",
+          "sig": "4HqvVLBjwQVvtB4nhqYEpUCXF/FQhhJogAJcZzPEGxm60yqxtRkwhv96Su4ZPxnX5aENg6jNiROZKtKeduc1Bw==",
+          "size": 55248254,
+          "published": "2026-12-07T19:11:10.896Z",
           "exe": "zeroclip.exe",
           "productName": "ZeroClip"
         },
