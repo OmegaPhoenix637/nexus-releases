@@ -17,12 +17,12 @@
       "tintColor": "8b5cf6",
       "versions": [
         {
-          "version": "0.1.24",
-          "buildVersion": "1024",
-          "date": "2026-12-07T15:43:26.668Z",
-          "localizedDescription": "Wisselveeg werkt altijd aan jouw rechterkant, ook als je de telefoon dwars houdt; de strook draait mee en past op kleine schermen. App-iconen zonder dubbele randen. Plated: geen per ongeluk gestarte timer van 1 minuut meer (Stop op het alarm zet de timer echt uit).",
-          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.24/Nexus-0.1.24-ios.ipa",
-          "size": 27516637,
+          "version": "0.1.25",
+          "buildVersion": "1025",
+          "date": "2026-12-07T16:51:23.849Z",
+          "localizedDescription": "Rounded cards on Home (no square corners), Twincord: paste an image in a chat, Twincord 4.3.0.",
+          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.25/Nexus-0.1.25-ios.ipa",
+          "size": 27528688,
           "minOSVersion": "17.0"
         }
       ],

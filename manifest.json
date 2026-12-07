@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-07T16:49:28.490Z",
+  "updated": "2026-12-07T16:51:23.849Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -12,8 +12,8 @@
       "color": "#8b5cf6",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
-      "version": "0.1.24",
-      "notes": "Wisselveeg werkt altijd aan jouw rechterkant, ook als je de telefoon dwars houdt; de strook draait mee en past op kleine schermen. App-iconen zonder dubbele randen. Plated: geen per ongeluk gestarte timer van 1 minuut meer (Stop op het alarm zet de timer echt uit).",
+      "version": "0.1.25",
+      "notes": "Rounded cards on Home (no square corners), Twincord: paste an image in a chat, Twincord 4.3.0.",
       "planned": [],
       "platforms": {
         "windows": {
@@ -41,14 +41,14 @@
           "versionCode": 1006
         },
         "ios": {
-          "version": "0.1.24",
-          "file": "Nexus-0.1.24-ios.ipa",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.24/Nexus-0.1.24-ios.ipa",
+          "version": "0.1.25",
+          "file": "Nexus-0.1.25-ios.ipa",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.25/Nexus-0.1.25-ios.ipa",
           "encrypted": false,
-          "sha256": "bbb6f5f344d6657c3bfaa58b7babc9654e7ff6360def629b31a621ace9ee3285",
-          "sig": "0UYQ9UU28Ov10cmKES1SqmfmeEu9Nh6ji3XTILBTh5uEQSH/pb9roBgb70G/4LE1Fr75eSkjc4UjxRb7xICmAg==",
-          "size": 27516637,
-          "published": "2026-12-07T15:43:26.668Z",
+          "sha256": "f7435d76db4622e39cc40fd728b68fc0397617c31a01ea33766a8c66a1a088d6",
+          "sig": "raieyZhuLqySdgfWgM2XLWj+f9fpUDCc5KfTAwlQRdsn05LXX1Pw+ifkvj0F+z1+oHAVtNR60xvqtwq+66RvAw==",
+          "size": 27528688,
+          "published": "2026-12-07T16:51:23.849Z",
           "bundleId": "app.nexus.ios"
         }
       }
