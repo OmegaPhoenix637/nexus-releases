@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-07T15:43:26.668Z",
+  "updated": "2026-12-07T15:50:09.142Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -97,21 +97,21 @@
       "color": "#22d3ee",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/trace.png",
-      "version": "0.2.2",
-      "notes": "Sync: nooit meer oudere conflict-versies. De iPhone vindt zijn vault terug na een update, oude versies worden herkend, notes worden altijd samengevoegd en bestaande conflict-kopieën worden vanzelf teruggezet in hun note. Een bug die op de pc soms de nieuwste versie wegzette is opgelost. Afbeeldingen tellen niet meer als link.",
+      "version": "0.2.3",
+      "notes": "Telefoon veel gebruiksvriendelijker: tabblad Overzicht (Galaxy, Tijdrivier, Heatmap), overal zoeken, voorstellen van Claude per bestand accepteren, documenten hernoemen/verplaatsen/verwijderen met ongedaan maken, bord volledig bewerken, planning met sleepbare balken, agenda met 3-dagenweergave, verbindingen en mindmap-gereedschap.",
       "planned": [],
       "platforms": {
         "android": {
-          "version": "0.2.2",
-          "file": "Trace-0.2.2-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/trace-v0.2.2/Trace-0.2.2-android.apk.nxe",
+          "version": "0.2.3",
+          "file": "Trace-0.2.3-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/trace-v0.2.3/Trace-0.2.3-android.apk.nxe",
           "encrypted": true,
-          "sha256": "52676a64c21446b4932c6856ba605626f1060c78ed4a5d78773c266b88174f63",
-          "sig": "jEV0lIQkgK4YsJmHwYPwrKEXktrd9wZfidHm4uwN1PueDVYc8ViqPqxd05L4+kt8Zpqxv4s7Jhoit4a4sLKrCw==",
-          "size": 22699862,
-          "published": "2026-12-03T10:15:39.790Z",
+          "sha256": "b9e73d425dfa90113da31226d3982d265a3e404007e220938d912d8db327d175",
+          "sig": "SsGy36xHEBOMcfBO2xtGuEUTfTsC3sKsZB9tike/ZdIL/7iD3D3viAYzSRSuvf4e6Aoqx2F2Yxpvdf+CAdGNBA==",
+          "size": 22863702,
+          "published": "2026-12-07T15:50:09.142Z",
           "package": "app.trace.desktop",
-          "versionCode": 2002
+          "versionCode": 2003
         },
         "windows": {
           "version": "0.2.2",
