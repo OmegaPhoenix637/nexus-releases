@@ -17,12 +17,12 @@
       "tintColor": "8b5cf6",
       "versions": [
         {
-          "version": "0.1.22",
-          "buildVersion": "1022",
-          "date": "2026-12-03T10:42:58.211Z",
-          "localizedDescription": "Bijgewerkt: Twincord",
-          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.22/Nexus-0.1.22-ios.ipa",
-          "size": 26810428,
+          "version": "0.1.23",
+          "buildVersion": "1023",
+          "date": "2026-12-07T15:11:04.442Z",
+          "localizedDescription": "Wisselen tussen apps met een veeg vanaf de rechterrand. Glance: ondertitelstijl per account en per film/serie (ook AirPlay), gelijkzetten van geluid en ondertitels bovenaan, geluidstype zichtbaar, betere bronkeuze per taal, Meer-pagina springt niet meer. Trace: veel gebruiksvriendelijker met overzichten, plan, mindmap-gereedschap en documentbeheer. ZeroClip: clips hernoemen en zoeken, volledig scherm pauzeert niet meer. Plated: timer met alarmgeluid.",
+          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.23/Nexus-0.1.23-ios.ipa",
+          "size": 27482551,
           "minOSVersion": "17.0"
         }
       ],
