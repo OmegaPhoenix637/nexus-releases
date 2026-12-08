@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-07T19:11:10.896Z",
+  "updated": "2026-12-08T20:57:31.053Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -260,6 +260,31 @@
           "published": "2026-12-07T16:49:28.490Z",
           "package": "app.twincord.mobile",
           "versionCode": 4003000
+        }
+      }
+    },
+    "shard": {
+      "id": "shard",
+      "name": "Shard",
+      "tagline": "Minecraft launcher: instances, Modrinth, Fabric, skins",
+      "color": "#9d8cff",
+      "mode": "background",
+      "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/shard.png",
+      "version": "0.1.0",
+      "notes": "Eerste versie van Shard: Minecraft-launcher (instances, Modrinth, Fabric, skins, offline accounts, Shard Boot) met de Shard Client voor 26.2, 26.3 en 26.4: eigen HUD met editor, Right Shift-menu met instellingen per onderdeel, laadschermen, zoom, freelook, crosshair met raakkleur, blokrand, raakkleur, eigen tijd/helder weer, auto sprint, screenshots naar klembord, presets en capes die je met vrienden deelt.",
+      "planned": [],
+      "platforms": {
+        "windows": {
+          "version": "0.1.0",
+          "file": "Shard-0.1.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/shard-v0.1.0/Shard-0.1.0-windows-x64-setup.exe.nxe",
+          "encrypted": true,
+          "sha256": "9246d4ccee6433b228b69dd75a36387521ec2aaa14b54856955a02226e1084e3",
+          "sig": "YUECadefBtIhDMwU3X4xzhLgdgBECNc9O98uZ1YhL9/BRgFe8zXEbaPjPTtjSZ1Ed+CJT1GEB0fLJQNUU6IGCA==",
+          "size": 4104919,
+          "published": "2026-12-08T20:57:31.053Z",
+          "exe": "shard.exe",
+          "productName": "Shard"
         }
       }
     }
