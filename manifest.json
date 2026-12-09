@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-09T19:42:08.675Z",
+  "updated": "2026-12-09T20:00:57.656Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -270,19 +270,19 @@
       "color": "#9d8cff",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/shard.png",
-      "version": "0.2.0",
-      "notes": "Shard Client: DLSS (Super Resolution, frame generation 2x/3x/4x/dynamisch, Reflex) op Vulkan, ook met Vitrail-shaders; HUD performance (alleen hertekenen bij verandering, max updates per seconde, batchen) voor de Shard- en Minecraft-HUD; schalen in de HUD-editor via de hoek, scrollen of +/-; nette afsluiting zonder crash; render scale voor elke GPU.",
+      "version": "0.2.1",
+      "notes": "Mods: versie van elke mod zichtbaar, met één klik een andere versie kiezen (met wat er per versie botst met je andere mods), en problemen tussen mods vóór het starten (ontbrekende of verkeerde afhankelijkheden, mods die elkaar breken, verkeerde Minecraft-versie) met knoppen om ze op te lossen.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.2.0",
-          "file": "Shard-0.2.0-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/shard-v0.2.0/Shard-0.2.0-windows-x64-setup.exe.nxe",
+          "version": "0.2.1",
+          "file": "Shard-0.2.1-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/shard-v0.2.1/Shard-0.2.1-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "1ac65539065a7d9bcf51aa615f58b40c6e54714bf46b35eaf624ed3c1d1779f0",
-          "sig": "wBP32DKeJH3DUDF+VzAjB6RRQJVUt6Q/LIWQpU7w7tuBgKtRQqiWjLbnF3FMCY3PGFxQ3eBuH8EGzAkSgwm/Ag==",
-          "size": 4217519,
-          "published": "2026-12-09T19:42:08.675Z",
+          "sha256": "07c00760f5d18ffdf66f24964652763357eeb5a91e52c5f2ea65239521b5f6d3",
+          "sig": "MoKTBx7P+Q7eZWgpYpLSGnaghcT7kq7gJilYD8s5Rm5MmfT8cP9E9YKsGIMlxTwm7XzYdc+wsUzkBvLaKwtTBA==",
+          "size": 4272553,
+          "published": "2026-12-09T20:00:57.656Z",
           "exe": "shard.exe",
           "productName": "Shard"
         }
