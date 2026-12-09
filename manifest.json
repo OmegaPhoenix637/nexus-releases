@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-09T20:00:57.656Z",
+  "updated": "2026-12-09T21:12:35.667Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -270,19 +270,19 @@
       "color": "#9d8cff",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/shard.png",
-      "version": "0.2.1",
-      "notes": "Mods: versie van elke mod zichtbaar, met één klik een andere versie kiezen (met wat er per versie botst met je andere mods), en problemen tussen mods vóór het starten (ontbrekende of verkeerde afhankelijkheden, mods die elkaar breken, verkeerde Minecraft-versie) met knoppen om ze op te lossen.",
+      "version": "0.2.2",
+      "notes": "DLSS werkt nu vanuit de launcher: zet per instance 'NVIDIA DLSS & Frame Generation' aan (Settings). De eerste start downloadt NVIDIA Streamline eenmalig (~280 MB) en zet het spel op Vulkan. In het spel toont de DLSS-kaart of DLSS actief is en anders waarom niet. Fix: DLSS viel uit met Vitrail-shaders terwijl het pack opwarmde.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.2.1",
-          "file": "Shard-0.2.1-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/shard-v0.2.1/Shard-0.2.1-windows-x64-setup.exe.nxe",
+          "version": "0.2.2",
+          "file": "Shard-0.2.2-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/shard-v0.2.2/Shard-0.2.2-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "07c00760f5d18ffdf66f24964652763357eeb5a91e52c5f2ea65239521b5f6d3",
-          "sig": "MoKTBx7P+Q7eZWgpYpLSGnaghcT7kq7gJilYD8s5Rm5MmfT8cP9E9YKsGIMlxTwm7XzYdc+wsUzkBvLaKwtTBA==",
-          "size": 4272553,
-          "published": "2026-12-09T20:00:57.656Z",
+          "sha256": "872a3de8341aa32e2d5837ea104aeb7844bad1d4f997bd1a1acb4967c0dffd20",
+          "sig": "hLK4XaY2I6XkJVKOOTJq2sL5DVG370dl7VkwLhCA2zpH34r5Ogrt2LS6HtvKRSkFDRMQqGWfFCBwaYjVfP0PAg==",
+          "size": 4281505,
+          "published": "2026-12-09T21:12:35.667Z",
           "exe": "shard.exe",
           "productName": "Shard"
         }
