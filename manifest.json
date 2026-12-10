@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-10T19:31:33.972Z",
+  "updated": "2026-12-10T19:34:40.088Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -60,8 +60,8 @@
       "color": "#8b5cf6",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/glance.png",
-      "version": "0.3.6",
-      "notes": "Per serie een upscaler kiezen (bijv. AI 4K Quality) die elke aflevering aangaat. Zet je hem in een aflevering aan of uit, dan onthoudt Glance dat voor de volgende afleveringen van die serie.",
+      "version": "0.3.7",
+      "notes": "Fix: profiel wisselen liet de app soms vastlopen (een sync bouwde de hele app opnieuw op).",
       "planned": [],
       "platforms": {
         "android": {
@@ -77,14 +77,14 @@
           "versionCode": 3000
         },
         "windows": {
-          "version": "0.3.6",
-          "file": "Glance-0.3.6-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.3.6/Glance-0.3.6-windows-x64-setup.exe.nxe",
+          "version": "0.3.7",
+          "file": "Glance-0.3.7-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.3.7/Glance-0.3.7-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "c49616fd53d1c2fc909085670fd0462d1e8515f1b6df63963b37271a13367497",
-          "sig": "fYDw04b7Ur0H3FYnS+y5Mh4MP9nlxz0gV0B2QbxaaXhoIA4BjKGS5ogRIL96ntrfDDIphzP7hCWpxfpQmzr/Cg==",
-          "size": 61606374,
-          "published": "2026-12-03T08:37:06.303Z",
+          "sha256": "defca6952d5484386de6bc4950aa6a81f1741b49821f76b3a02c0f9baff82145",
+          "sig": "8cc6LshgAEeE5jzcYWcMh/T8IVEUqV3uscppNq0j25loxvEHBJRURPeD2Ej/3cUwSfU20pK44ORywYzz59bpDQ==",
+          "size": 61623390,
+          "published": "2026-12-10T19:34:40.088Z",
           "exe": "glance-desktop.exe",
           "productName": "Glance"
         }
