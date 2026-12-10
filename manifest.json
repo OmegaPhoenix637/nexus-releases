@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-10T19:34:40.088Z",
+  "updated": "2026-12-10T19:42:21.347Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -233,19 +233,19 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.3.2",
-      "notes": "Twinnie hears the whole Hey Twin before the AI checks it (far fewer misses), Teach my voice shows all 12 steps and pauses Twinnie while you record",
+      "version": "4.3.3",
+      "notes": "Je telefoon krijgt weer meldingen als Twincord op de pc alleen in het systeemvak staat.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.3.2",
-          "file": "Twincord-4.3.2-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.3.2/Twincord-4.3.2-windows-x64-setup.exe.nxe",
+          "version": "4.3.3",
+          "file": "Twincord-4.3.3-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.3.3/Twincord-4.3.3-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "2e0c489a8d886e427932f2aaf5ca96cc827645de3ec1346a2205a3339074353d",
-          "sig": "IW0+xljG5vyBtCIG34s6wlXBwfKXHDahAea5NvOZyEj2uU4XWThOXszxukc1w8lHn1gXSFXisLhx/MCR3xv3Dg==",
-          "size": 21813943,
-          "published": "2026-12-07T19:01:31.314Z",
+          "sha256": "23c4bef33bbbb9890f710d0c8357830e1f137708b055be22c7582a99211a4ce2",
+          "sig": "ic7D403wfv2KJsqsNlZ6J9MO5yBaLgz3CaP6c3G24d7mIyviTK4Gf+DonmxM0dPk2EJNujrcN55BkfKmnThKDg==",
+          "size": 21777121,
+          "published": "2026-12-10T19:42:21.347Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
