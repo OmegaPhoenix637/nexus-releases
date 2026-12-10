@@ -17,12 +17,12 @@
       "tintColor": "8b5cf6",
       "versions": [
         {
-          "version": "0.1.25",
-          "buildVersion": "1025",
-          "date": "2026-12-07T16:51:23.849Z",
-          "localizedDescription": "Rounded cards on Home (no square corners), Twincord: paste an image in a chat, Twincord 4.3.0.",
-          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.25/Nexus-0.1.25-ios.ipa",
-          "size": 27528688,
+          "version": "0.1.26",
+          "buildVersion": "1026",
+          "date": "2026-12-10T20:19:54.855Z",
+          "localizedDescription": "Bijgewerkt: Twincord",
+          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.26/Nexus-0.1.26-ios.ipa",
+          "size": 27555290,
           "minOSVersion": "17.0"
         }
       ],

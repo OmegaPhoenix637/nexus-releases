@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-10T20:18:28.024Z",
+  "updated": "2026-12-10T20:19:54.855Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -12,8 +12,8 @@
       "color": "#8b5cf6",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
-      "version": "0.1.25",
-      "notes": "Rounded cards on Home (no square corners), Twincord: paste an image in a chat, Twincord 4.3.0.",
+      "version": "0.1.26",
+      "notes": "Bijgewerkt: Twincord",
       "planned": [],
       "platforms": {
         "windows": {
@@ -41,14 +41,14 @@
           "versionCode": 1006
         },
         "ios": {
-          "version": "0.1.25",
-          "file": "Nexus-0.1.25-ios.ipa",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.25/Nexus-0.1.25-ios.ipa",
+          "version": "0.1.26",
+          "file": "Nexus-0.1.26-ios.ipa",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.26/Nexus-0.1.26-ios.ipa",
           "encrypted": false,
-          "sha256": "f7435d76db4622e39cc40fd728b68fc0397617c31a01ea33766a8c66a1a088d6",
-          "sig": "raieyZhuLqySdgfWgM2XLWj+f9fpUDCc5KfTAwlQRdsn05LXX1Pw+ifkvj0F+z1+oHAVtNR60xvqtwq+66RvAw==",
-          "size": 27528688,
-          "published": "2026-12-07T16:51:23.849Z",
+          "sha256": "6d8685fecfa4cc27872307821ac51e9be4d01e916e1ee2766c822eb4498a8eb7",
+          "sig": "9SRqfwMO2nQ6IevDWtFZ3PNWo3skOF1Uf/Q/JuVlnic+uSKE5hnLYcRKVsVlb/0sozBZXTqc7GLV00FLoqfzBQ==",
+          "size": 27555290,
+          "published": "2026-12-10T20:19:54.855Z",
           "bundleId": "app.nexus.ios"
         }
       }
