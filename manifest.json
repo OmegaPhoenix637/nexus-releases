@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-09T21:29:07.740Z",
+  "updated": "2026-12-10T19:31:33.972Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -270,19 +270,19 @@
       "color": "#9d8cff",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/shard.png",
-      "version": "0.2.3",
-      "notes": "Fix: crash bij het betreden van een wereld met DLSS en Vitrail-shaders ('Color texture is closed').",
+      "version": "0.2.4",
+      "notes": "FPS-teller toont bij frame generation de frames op het scherm, inclusief de gegenereerde (bijv. FPS 320 (80 x4)).",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.2.3",
-          "file": "Shard-0.2.3-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/shard-v0.2.3/Shard-0.2.3-windows-x64-setup.exe.nxe",
+          "version": "0.2.4",
+          "file": "Shard-0.2.4-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/shard-v0.2.4/Shard-0.2.4-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "430c6b02b31298d42973d73a9b75c9384fbf6dc8c52c27d97bcf7ea2d62142b9",
-          "sig": "LED2IaJdJvdGOpeZNDRmE+Dl9J2sDT3iNec+QpUN5obqzCL5E2lrbZlvciX5miH6UiQi3E8nbZVm9U8WyjxSAw==",
-          "size": 4280417,
-          "published": "2026-12-09T21:29:07.740Z",
+          "sha256": "91f16fbc9ef2b32a6de9756264ce9278de51833de8550c5cf464ffa496b58962",
+          "sig": "ceqp6KhMMeAbfjn/WTCm2PJk51IXgSjgFE4Uo6ovmGgQnPE3GXgMSPHesQ+DxKVyH+YkG8pr0zFkhEOgbX5pDA==",
+          "size": 4280065,
+          "published": "2026-12-10T19:31:33.972Z",
           "exe": "shard.exe",
           "productName": "Shard"
         }
