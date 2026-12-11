@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-11T18:16:46.664Z",
+  "updated": "2026-12-11T18:30:15.365Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -270,19 +270,19 @@
       "color": "#9d8cff",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/shard.png",
-      "version": "0.2.4",
-      "notes": "FPS-teller toont bij frame generation de frames op het scherm, inclusief de gegenereerde (bijv. FPS 320 (80 x4)).",
+      "version": "0.2.5",
+      "notes": "Frame generation werkt nu ook met vsync aan (vsync gaat vanzelf uit zolang FG draait). NVIDIA Reflex is een eigen instelling, ook zonder DLSS. Met DLSS aan staat de eigen TAA van de shaderpack uit: minder wazig.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.2.4",
-          "file": "Shard-0.2.4-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/shard-v0.2.4/Shard-0.2.4-windows-x64-setup.exe.nxe",
+          "version": "0.2.5",
+          "file": "Shard-0.2.5-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/shard-v0.2.5/Shard-0.2.5-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "91f16fbc9ef2b32a6de9756264ce9278de51833de8550c5cf464ffa496b58962",
-          "sig": "ceqp6KhMMeAbfjn/WTCm2PJk51IXgSjgFE4Uo6ovmGgQnPE3GXgMSPHesQ+DxKVyH+YkG8pr0zFkhEOgbX5pDA==",
-          "size": 4280065,
-          "published": "2026-12-10T19:31:33.972Z",
+          "sha256": "8ad6a101a014404fccf7c83f208a9de22312d9f45ddce21664a810327fdccaf0",
+          "sig": "47ZXa1AekhISRdkJ2w7aDXmN4Mmr5VAEjVl9YmrVJt3nJ2YvcGuDQo92V3pwQ8rGaeAHPoTBxqUuTlYweli4BQ==",
+          "size": 4285576,
+          "published": "2026-12-11T18:30:15.365Z",
           "exe": "shard.exe",
           "productName": "Shard"
         }
