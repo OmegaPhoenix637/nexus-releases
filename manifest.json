@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-13T11:34:15.264Z",
+  "updated": "2026-12-13T12:06:54.605Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -60,8 +60,8 @@
       "color": "#8b5cf6",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/glance.png",
-      "version": "0.3.8",
-      "notes": "Profiel wisselen werkt weer: de app liep niet meer vast na het klikken op je profiel.",
+      "version": "0.4.0",
+      "notes": "IPTV films and series in the normal catalogue (also search by language, folders, same menu); TV: audio and subtitle track details; TV: trailers via the YouTube app; PC: subtitles stay right after off/on",
       "planned": [],
       "platforms": {
         "android": {
@@ -77,16 +77,28 @@
           "versionCode": 3000
         },
         "windows": {
-          "version": "0.3.8",
-          "file": "Glance-0.3.8-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.3.8/Glance-0.3.8-windows-x64-setup.exe.nxe",
+          "version": "0.4.0",
+          "file": "Glance-0.4.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.4.0/Glance-0.4.0-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "fccabfd174997f931c303a3737836384d6bc24dad208374b821aad63f1cf1317",
-          "sig": "uBT9+TY4Tr4XnjFe8ajVt1bknvxemGLcdhTS7qZoOB3/rovn61yIJqwRRtTqM9oQQtiC8vRdJcwW6+Eowx2jBw==",
-          "size": 61596734,
-          "published": "2026-12-11T18:16:46.664Z",
+          "sha256": "9c6070c2223a049f9d27a9f63c7fb7141bd727d4860d14659bdfed8579e7fd86",
+          "sig": "2s/TMQdLY4zoTRXcJEmDCFHOjSDpTLPdWKAix7lmU55N4voNqq6Rzd31aavBOdlbdG39RuhzGyenH2I0pXKfAA==",
+          "size": 61629656,
+          "published": "2026-12-13T12:06:54.605Z",
           "exe": "glance-desktop.exe",
           "productName": "Glance"
+        },
+        "tv": {
+          "version": "0.4.0",
+          "file": "Glance-0.4.0-tv.tpk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.4.0/Glance-0.4.0-tv.tpk.nxe",
+          "encrypted": true,
+          "sha256": "9bf24d0bedf83817f4dd6a1baf14a3aff7a0d1ccb78a374b8c6b43b06a638c58",
+          "sig": "7ntnVIvtazGvODcCxqawKfMpMzPA6kp91k0LJxUv0GOh6x1UuXxQjoBnLDiDbsZB7VtWdUCxiIUDKiRFGa23Dw==",
+          "size": 5568751,
+          "published": "2026-12-13T12:06:54.605Z",
+          "package": "app.glance.tv",
+          "versionCode": 4000
         }
       }
     },
