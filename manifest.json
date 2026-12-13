@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-13T12:14:29.412Z",
+  "updated": "2026-12-13T14:00:39.765Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -245,19 +245,19 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.4.2",
-      "notes": "Twinnie always shows on the screen Twincord is on (moves away only for an exclusive fullscreen game there)",
+      "version": "4.4.3",
+      "notes": "Phones get notifications right after you quit Twincord on the PC (before, up to 3 minutes stayed quiet); going to the tray counts at once",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.4.2",
-          "file": "Twincord-4.4.2-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.2/Twincord-4.4.2-windows-x64-setup.exe.nxe",
+          "version": "4.4.3",
+          "file": "Twincord-4.4.3-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.3/Twincord-4.4.3-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "b89af6361a1525f4070eb7a73b7be44559b60d851a96fbbca4915f7c82a978ac",
-          "sig": "cLU+gWwPYmLbGXFTtuiW8vLFTBf2YDEOnvhu9XZozPzM3I8QI3KnGznMXeMx0RoFJ3qazG9IVNzsL//U8ImjBg==",
-          "size": 21908135,
-          "published": "2026-12-13T12:14:29.412Z",
+          "sha256": "65d8da4d4c60b909c6723eada6a24db004ebae163050d93b9136586398cb8b88",
+          "sig": "LGu+ht7PQHHNZ0OgBKovsPsHb64caFn1Vljc35Qd9bqCm2SGcuDFvjmHmV7V6c4q4s4z1bGJNRgS6DyxG4VvBA==",
+          "size": 21936663,
+          "published": "2026-12-13T14:00:39.765Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
