@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-11T18:30:15.365Z",
+  "updated": "2026-12-13T11:32:01.945Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -233,19 +233,19 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.4.0",
-      "notes": "Video's spelen in Twincord zelf: YouTube-links, ZeroClip-clips en links naar videobestanden (Windows, iPhone, Android). De chat met je broer toont de agenda van vandaag bovenaan.",
+      "version": "4.4.1",
+      "notes": "iPhone: meldingen via een kleine Twincord-app op je beginscherm (Ik > Meldingen > Meldingen instellen). Pc: Start met Windows opent het venster weer, venster komt terug op zijn plek, Twinnie op één vaste plek en niet meer wakker van zuchten.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.4.0",
-          "file": "Twincord-4.4.0-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.0/Twincord-4.4.0-windows-x64-setup.exe.nxe",
+          "version": "4.4.1",
+          "file": "Twincord-4.4.1-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.1/Twincord-4.4.1-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "84ee4d0cb00a0a808eb3820f4747968f7713883679101ec97d1da25124483c46",
-          "sig": "8N8p1c9UtnYqzE2HcgH/5nuoCimGqGJK7xzzj9c/hT7HGb+J7I8+WTRShaJnkTR1XZJ03JqaXNxCTjhFlAj9DQ==",
-          "size": 21905662,
-          "published": "2026-12-10T20:18:28.024Z",
+          "sha256": "f75ffce58b7df70938dc855e168c865528c40e18d46bc1cd97ac486284aa9598",
+          "sig": "YXwGTP8G0oVWRCsnpgTuMrCAfIzlUSTzof/7buo9gyiOOH5RSetkmpEUn/jqeV5UBH3kmkj7xb3KAdamNmNwAw==",
+          "size": 21916374,
+          "published": "2026-12-13T11:32:01.945Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
