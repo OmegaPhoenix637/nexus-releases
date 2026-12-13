@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-13T12:06:54.605Z",
+  "updated": "2026-12-13T12:14:29.412Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -245,19 +245,19 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.4.1",
-      "notes": "iPhone: meldingen via een kleine Twincord-app op je beginscherm (Ik > Meldingen > Meldingen instellen). Pc: Start met Windows opent het venster weer, venster komt terug op zijn plek, Twinnie op één vaste plek en niet meer wakker van zuchten.",
+      "version": "4.4.2",
+      "notes": "Twinnie always shows on the screen Twincord is on (moves away only for an exclusive fullscreen game there)",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.4.1",
-          "file": "Twincord-4.4.1-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.1/Twincord-4.4.1-windows-x64-setup.exe.nxe",
+          "version": "4.4.2",
+          "file": "Twincord-4.4.2-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.2/Twincord-4.4.2-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "f75ffce58b7df70938dc855e168c865528c40e18d46bc1cd97ac486284aa9598",
-          "sig": "YXwGTP8G0oVWRCsnpgTuMrCAfIzlUSTzof/7buo9gyiOOH5RSetkmpEUn/jqeV5UBH3kmkj7xb3KAdamNmNwAw==",
-          "size": 21916374,
-          "published": "2026-12-13T11:32:01.945Z",
+          "sha256": "b89af6361a1525f4070eb7a73b7be44559b60d851a96fbbca4915f7c82a978ac",
+          "sig": "cLU+gWwPYmLbGXFTtuiW8vLFTBf2YDEOnvhu9XZozPzM3I8QI3KnGznMXeMx0RoFJ3qazG9IVNzsL//U8ImjBg==",
+          "size": 21908135,
+          "published": "2026-12-13T12:14:29.412Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
