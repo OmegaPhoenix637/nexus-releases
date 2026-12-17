@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-13T14:37:02.054Z",
+  "updated": "2026-12-17T09:02:44.213Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -109,8 +109,8 @@
       "color": "#22d3ee",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/trace.png",
-      "version": "0.2.3",
-      "notes": "Telefoon veel gebruiksvriendelijker: tabblad Overzicht (Galaxy, Tijdrivier, Heatmap), overal zoeken, voorstellen van Claude per bestand accepteren, documenten hernoemen/verplaatsen/verwijderen met ongedaan maken, bord volledig bewerken, planning met sleepbare balken, agenda met 3-dagenweergave, verbindingen en mindmap-gereedschap.",
+      "version": "0.2.4",
+      "notes": "GitHub sync uses the account that owns your vault (fixes 'Repository niet gevonden' with two GitHub accounts) and repairs itself after an interrupted sync",
       "planned": [],
       "platforms": {
         "android": {
@@ -126,14 +126,14 @@
           "versionCode": 2003
         },
         "windows": {
-          "version": "0.2.2",
-          "file": "Trace-0.2.2-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/trace-v0.2.2/Trace-0.2.2-windows-x64-setup.exe.nxe",
+          "version": "0.2.4",
+          "file": "Trace-0.2.4-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/trace-v0.2.4/Trace-0.2.4-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "b53e945433b3ec590750b0bd425754a3c101ac27f0249628ae29b99af7933b80",
-          "sig": "DMNMnJj0QkkpZG7+Oav6PMThaPgfLkh2n9YE+5nX6ljBwSVKv11SSS/cHM7sFdjoPfRLZxgdCL0Rn8hKwGDiBQ==",
-          "size": 9265595,
-          "published": "2026-12-03T10:15:39.790Z",
+          "sha256": "9720fab4e609fe8d07d2b6d02f4d04e43d9fd120f1ab763346b3a67e91c5c22b",
+          "sig": "7ac3BiiDFlykP6Wiry2UaEAMYZi69HnB0e2I9KGzbNrOuJibP+zqUpNvrm8juoM1LtPkZHx2Wdp0kXqK9DQpAQ==",
+          "size": 9278492,
+          "published": "2026-12-17T09:02:44.213Z",
           "exe": "trace-desktop.exe",
           "productName": "Trace"
         }
