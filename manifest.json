@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-17T09:02:44.213Z",
+  "updated": "2026-12-17T10:01:40.078Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -60,45 +60,45 @@
       "color": "#8b5cf6",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/glance.png",
-      "version": "0.4.0",
-      "notes": "IPTV films and series in the normal catalogue (also search by language, folders, same menu); TV: audio and subtitle track details; TV: trailers via the YouTube app; PC: subtitles stay right after off/on",
+      "version": "0.5.0",
+      "notes": "Film collections and franchises with story order, Upcoming tab, trailers in the player, series open at your furthest episode, smarter source loading, more subtitle options",
       "planned": [],
       "platforms": {
         "android": {
-          "version": "0.3.0",
-          "file": "Glance-0.3.0-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.3.0/Glance-0.3.0-android.apk.nxe",
+          "version": "0.5.0",
+          "file": "Glance-0.5.0-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.5.0/Glance-0.5.0-android.apk.nxe",
           "encrypted": true,
-          "sha256": "efafb99bb9a24f17978e781dca517c805c8cd49cfa049a2e3ecdabe73fa97f4c",
-          "sig": "zjwCIGzL/1Rs3zTIRcHHbtaA2G8XqP69XZkhywiLACTCTk3V2YE0yXoPeUqQbhCy1Cm+/W595/iRzDXw9+4EBA==",
+          "sha256": "fe03749b09d50a7255e87e1929c7f4e8ef76e453133407cd94a1742627242d91",
+          "sig": "4sl/KtYFFrFfziY5dDABtnbfvY9f2yP6rSkStYYAFxHR0uHcG3ArRLbAVcHd9OAnJ57U/S9Xs65XHlMbq0kDBw==",
           "size": 8555423,
-          "published": "2026-11-28T14:09:21.350Z",
+          "published": "2026-12-17T10:01:40.078Z",
           "package": "app.glance.android",
-          "versionCode": 3000
+          "versionCode": 5000
         },
         "windows": {
-          "version": "0.4.0",
-          "file": "Glance-0.4.0-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.4.0/Glance-0.4.0-windows-x64-setup.exe.nxe",
+          "version": "0.5.0",
+          "file": "Glance-0.5.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.5.0/Glance-0.5.0-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "9c6070c2223a049f9d27a9f63c7fb7141bd727d4860d14659bdfed8579e7fd86",
-          "sig": "2s/TMQdLY4zoTRXcJEmDCFHOjSDpTLPdWKAix7lmU55N4voNqq6Rzd31aavBOdlbdG39RuhzGyenH2I0pXKfAA==",
-          "size": 61629656,
-          "published": "2026-12-13T12:06:54.605Z",
+          "sha256": "f543cdd7c571b15586580231505874839eeff425c6c48344c4e5e9e7ceba7895",
+          "sig": "Hb9r7sYu01ZvY/1BfVHw7awaxTzcT6uIZFdnz9ACl+7lUVzunkk1LZjTYhRpuTqdrbAvgv2dWhSyK+28wPB4Cg==",
+          "size": 61680438,
+          "published": "2026-12-17T10:01:40.078Z",
           "exe": "glance-desktop.exe",
           "productName": "Glance"
         },
         "tv": {
-          "version": "0.4.0",
-          "file": "Glance-0.4.0-tv.tpk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.4.0/Glance-0.4.0-tv.tpk.nxe",
+          "version": "0.5.0",
+          "file": "Glance-0.5.0-tv.tpk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.5.0/Glance-0.5.0-tv.tpk.nxe",
           "encrypted": true,
-          "sha256": "9bf24d0bedf83817f4dd6a1baf14a3aff7a0d1ccb78a374b8c6b43b06a638c58",
-          "sig": "7ntnVIvtazGvODcCxqawKfMpMzPA6kp91k0LJxUv0GOh6x1UuXxQjoBnLDiDbsZB7VtWdUCxiIUDKiRFGa23Dw==",
-          "size": 5568751,
-          "published": "2026-12-13T12:06:54.605Z",
+          "sha256": "b0337e9aece0ad8fc12fbab2b89ff2b0757d7a56abe943c9a0d66c2fdb4bce85",
+          "sig": "zzFpEBDUCiijGU7TNCXVGTjngSsnIE0VxEdI3PgoDo5eH2gKKDOnTXr44OSTiE5gOX7txln7qpRltZ//4mNXBQ==",
+          "size": 5568910,
+          "published": "2026-12-17T10:01:40.078Z",
           "package": "app.glance.tv",
-          "versionCode": 4000
+          "versionCode": 5000
         }
       }
     },
