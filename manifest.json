@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-17T12:18:14.487Z",
+  "updated": "2026-12-17T12:53:32.410Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -60,21 +60,21 @@
       "color": "#8b5cf6",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/glance.png",
-      "version": "0.5.5",
-      "notes": "Filmreeks opnieuw ontworpen: drie rijen, elke knop makkelijk bereikbaar met pijltjes en controller",
+      "version": "0.5.6",
+      "notes": "Filmreeksen, Binnenkort, grootte-instelling, Atmos/2.0 bij audiosporen",
       "planned": [],
       "platforms": {
         "android": {
-          "version": "0.5.0",
-          "file": "Glance-0.5.0-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.5.0/Glance-0.5.0-android.apk.nxe",
+          "version": "0.5.6",
+          "file": "Glance-0.5.6-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.5.6/Glance-0.5.6-android.apk.nxe",
           "encrypted": true,
-          "sha256": "fe03749b09d50a7255e87e1929c7f4e8ef76e453133407cd94a1742627242d91",
-          "sig": "4sl/KtYFFrFfziY5dDABtnbfvY9f2yP6rSkStYYAFxHR0uHcG3ArRLbAVcHd9OAnJ57U/S9Xs65XHlMbq0kDBw==",
-          "size": 8555423,
-          "published": "2026-12-17T10:01:40.078Z",
+          "sha256": "84263eba3963d649f141e421a494ebfe033420ceaf3c2f20ac007eef7ccb2158",
+          "sig": "yvQBZUXxVTtzA/UsbBgF7Nd++zC88AMT27Dc3y42NadbaBTuGSkM95gzoT4BGNdI2TbiVrx+4QZ9jbO+VNPBDQ==",
+          "size": 8640248,
+          "published": "2026-12-17T12:53:32.410Z",
           "package": "app.glance.android",
-          "versionCode": 5000
+          "versionCode": 5006
         },
         "windows": {
           "version": "0.5.5",
