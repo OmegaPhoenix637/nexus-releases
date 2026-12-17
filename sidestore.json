@@ -17,12 +17,12 @@
       "tintColor": "8b5cf6",
       "versions": [
         {
-          "version": "0.1.30",
-          "buildVersion": "1030",
-          "date": "2026-12-17T13:02:35.913Z",
-          "localizedDescription": "Bijgewerkt: Glance",
-          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.30/Nexus-0.1.30-ios.ipa",
-          "size": 27881157,
+          "version": "0.1.31",
+          "buildVersion": "1031",
+          "date": "2026-12-17T13:22:18.887Z",
+          "localizedDescription": "Glance: filmreeks past op staande telefoon en iPad",
+          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.31/Nexus-0.1.31-ios.ipa",
+          "size": 27893405,
           "minOSVersion": "17.0"
         }
       ],
