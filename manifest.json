@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-17T10:20:11.566Z",
+  "updated": "2026-12-17T10:53:25.450Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -60,8 +60,8 @@
       "color": "#8b5cf6",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/glance.png",
-      "version": "0.5.1",
-      "notes": "TV: film collections with story order, Upcoming tab and home row, collections in search, Surprise me choices, faster loading, keyboard focus fix",
+      "version": "0.5.2",
+      "notes": "Grootte-instelling (alles, posters, tekst, knoppen, pop-up, detail), Trailer-knop en slepen in filmreeksen, Details sneller bereikbaar, posters laden zonder hover, trailer probeert opnieuw",
       "planned": [],
       "platforms": {
         "android": {
@@ -77,14 +77,14 @@
           "versionCode": 5000
         },
         "windows": {
-          "version": "0.5.0",
-          "file": "Glance-0.5.0-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.5.0/Glance-0.5.0-windows-x64-setup.exe.nxe",
+          "version": "0.5.2",
+          "file": "Glance-0.5.2-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.5.2/Glance-0.5.2-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "f543cdd7c571b15586580231505874839eeff425c6c48344c4e5e9e7ceba7895",
-          "sig": "Hb9r7sYu01ZvY/1BfVHw7awaxTzcT6uIZFdnz9ACl+7lUVzunkk1LZjTYhRpuTqdrbAvgv2dWhSyK+28wPB4Cg==",
-          "size": 61680438,
-          "published": "2026-12-17T10:01:40.078Z",
+          "sha256": "2e44293324131b374d8700a434e7c261753e9618323aa46e8914a751726135f0",
+          "sig": "EHg5cq+Pe98wqgalGzyOIfHbHjQ8F3EAIsmJe7IFU89kFLO8k1hyAOU2Vip2waUH7RsVlBOrAfwatVWBYsCrBQ==",
+          "size": 61684525,
+          "published": "2026-12-17T10:53:25.450Z",
           "exe": "glance-desktop.exe",
           "productName": "Glance"
         },
