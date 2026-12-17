@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-17T10:05:30.865Z",
+  "updated": "2026-12-17T10:20:11.566Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -60,8 +60,8 @@
       "color": "#8b5cf6",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/glance.png",
-      "version": "0.5.0",
-      "notes": "Film collections and franchises with story order, Upcoming tab, trailers in the player, series open at your furthest episode, smarter source loading, more subtitle options",
+      "version": "0.5.1",
+      "notes": "TV: film collections with story order, Upcoming tab and home row, collections in search, Surprise me choices, faster loading, keyboard focus fix",
       "planned": [],
       "platforms": {
         "android": {
@@ -89,16 +89,16 @@
           "productName": "Glance"
         },
         "tv": {
-          "version": "0.5.0",
-          "file": "Glance-0.5.0-tv.tpk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.5.0/Glance-0.5.0-tv.tpk.nxe",
+          "version": "0.5.1",
+          "file": "Glance-0.5.1-tv.tpk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.5.1/Glance-0.5.1-tv.tpk.nxe",
           "encrypted": true,
-          "sha256": "b0337e9aece0ad8fc12fbab2b89ff2b0757d7a56abe943c9a0d66c2fdb4bce85",
-          "sig": "zzFpEBDUCiijGU7TNCXVGTjngSsnIE0VxEdI3PgoDo5eH2gKKDOnTXr44OSTiE5gOX7txln7qpRltZ//4mNXBQ==",
-          "size": 5568910,
-          "published": "2026-12-17T10:01:40.078Z",
+          "sha256": "2b3eef4dad6b97141982a71547d6080e7830ae61f4978bd4c53ce042f5ddd2e5",
+          "sig": "mV6ClfDqiA9rZLFd969LqUwy4r4zQskj66dTJK26oMe+USPSxWQap+0UhUSBVDhH0Rkb5I7+1554yQlfJuOdAg==",
+          "size": 5606876,
+          "published": "2026-12-17T10:20:11.566Z",
           "package": "app.glance.tv",
-          "versionCode": 5000
+          "versionCode": 5001
         }
       }
     },
