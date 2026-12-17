@@ -17,12 +17,12 @@
       "tintColor": "8b5cf6",
       "versions": [
         {
-          "version": "0.1.28",
-          "buildVersion": "1028",
-          "date": "2026-12-13T14:37:02.054Z",
-          "localizedDescription": "Bijgewerkt: Twincord",
-          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.28/Nexus-0.1.28-ios.ipa",
-          "size": 27604906,
+          "version": "0.1.29",
+          "buildVersion": "1029",
+          "date": "2026-12-17T10:05:30.865Z",
+          "localizedDescription": "Bijgewerkt: Glance",
+          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.29/Nexus-0.1.29-ios.ipa",
+          "size": 27606642,
           "minOSVersion": "17.0"
         }
       ],
