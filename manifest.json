@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-17T11:40:07.273Z",
+  "updated": "2026-12-17T12:18:14.487Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -60,8 +60,8 @@
       "color": "#8b5cf6",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/glance.png",
-      "version": "0.5.4",
-      "notes": "Filmreeks past in één scherm met vaste knoppen, omhoog = Details met controller, pop-up-knoppen binnen de rand",
+      "version": "0.5.5",
+      "notes": "Filmreeks opnieuw ontworpen: drie rijen, elke knop makkelijk bereikbaar met pijltjes en controller",
       "planned": [],
       "platforms": {
         "android": {
@@ -77,14 +77,14 @@
           "versionCode": 5000
         },
         "windows": {
-          "version": "0.5.4",
-          "file": "Glance-0.5.4-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.5.4/Glance-0.5.4-windows-x64-setup.exe.nxe",
+          "version": "0.5.5",
+          "file": "Glance-0.5.5-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.5.5/Glance-0.5.5-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "beeeed1530a3b59178c93e17246baf52e367e36a1ab1f526b061c6e33e8fedf6",
-          "sig": "8Bnn21KWTWtdotUnwxjXAr1Qg8ZfwL8A6fodiWjxwQJd7MTKd5NfkMm4bF1rXpXJFdfUos3gwHbIiLqYmFfYBA==",
-          "size": 61697500,
-          "published": "2026-12-17T11:40:07.273Z",
+          "sha256": "e675a5c745b9dc1d4fabfcce308d0f6d890b167386767f08ee26eff62b8e37cc",
+          "sig": "KDggcns+QcmQ+ylPGB8vn9Y1o2whjiRn1dbZJDAmoDfVfllzHKcGjrXS+J4N+4tAeEBshavabI0g0LZ9PHUCCw==",
+          "size": 61685883,
+          "published": "2026-12-17T12:18:14.487Z",
           "exe": "glance-desktop.exe",
           "productName": "Glance"
         },
