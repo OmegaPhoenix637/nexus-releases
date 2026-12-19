@@ -17,12 +17,12 @@
       "tintColor": "8b5cf6",
       "versions": [
         {
-          "version": "0.1.31",
-          "buildVersion": "1031",
-          "date": "2026-12-17T13:22:18.887Z",
-          "localizedDescription": "Glance: filmreeks past op staande telefoon en iPad",
-          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.31/Nexus-0.1.31-ios.ipa",
-          "size": 27893405,
+          "version": "0.1.32",
+          "buildVersion": "1032",
+          "date": "2026-12-19T15:29:51.146Z",
+          "localizedDescription": "Glance: ondertitels gaan nu ook via AirPlay mee naar de tv",
+          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.32/Nexus-0.1.32-ios.ipa",
+          "size": 27897338,
           "minOSVersion": "17.0"
         }
       ],
