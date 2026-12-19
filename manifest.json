@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-19T16:17:11.816Z",
+  "updated": "2026-12-19T18:13:32.922Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -245,19 +245,19 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.4.5",
-      "notes": "Typen gaat altijd naar de chat; automatisch kijken werkt in gesprekken; nieuwe optie: kijken op volledig scherm",
+      "version": "4.4.6",
+      "notes": "Watch automatically also after a game; Twinnie wakes far less on noise and talk with 'twin' in it.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.4.5",
-          "file": "Twincord-4.4.5-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.5/Twincord-4.4.5-windows-x64-setup.exe.nxe",
+          "version": "4.4.6",
+          "file": "Twincord-4.4.6-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.6/Twincord-4.4.6-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "b7efac815f2e5143916b13e4aa0e40ce3ec6bbdecd72fc6cc1241d21a24dfb22",
-          "sig": "hfFK81k+/1lqTI+9i8Y74AKNwM8wFl42B7cVARatJGHO2FpzPAtqomS0XU111DjH+IMee5wEnv1/VFe7swNBCQ==",
-          "size": 21950358,
-          "published": "2026-12-19T16:17:11.816Z",
+          "sha256": "74fcf002e072d2befc99464520b2e664a657d55d779383ef00e4af71ed489d27",
+          "sig": "RKDmaxeK/clinNuX9EMISuC0SNRUMFtfRHI4aZH3dTTX5l7ZHkdye4NKUGrCDPeh104PRsPxR7tSjP9PeDQqCA==",
+          "size": 21970279,
+          "published": "2026-12-19T18:13:32.922Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
