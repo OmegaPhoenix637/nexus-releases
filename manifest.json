@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-19T15:29:51.146Z",
+  "updated": "2026-12-19T16:17:11.816Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -245,19 +245,19 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.4.4",
-      "notes": "iPhone notifications show the message text (encrypted by the sender, the server can't read it); tapping a notification opens Twincord",
+      "version": "4.4.5",
+      "notes": "Typen gaat altijd naar de chat; automatisch kijken werkt in gesprekken; nieuwe optie: kijken op volledig scherm",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.4.4",
-          "file": "Twincord-4.4.4-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.4/Twincord-4.4.4-windows-x64-setup.exe.nxe",
+          "version": "4.4.5",
+          "file": "Twincord-4.4.5-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.5/Twincord-4.4.5-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "d9c20bdcdb8ea21901a79a37a9e64f4b2f29a587011621090078792422b92690",
-          "sig": "cts5Wp6Zjxyihae4/68AoL7FRN8ljvxv+LwVWBF39418aQi7mcVvqcdgWcrTdbxbPB/G9yf6fd6+JE6bGUf0BA==",
-          "size": 21947806,
-          "published": "2026-12-13T14:35:16.923Z",
+          "sha256": "b7efac815f2e5143916b13e4aa0e40ce3ec6bbdecd72fc6cc1241d21a24dfb22",
+          "sig": "hfFK81k+/1lqTI+9i8Y74AKNwM8wFl42B7cVARatJGHO2FpzPAtqomS0XU111DjH+IMee5wEnv1/VFe7swNBCQ==",
+          "size": 21950358,
+          "published": "2026-12-19T16:17:11.816Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
