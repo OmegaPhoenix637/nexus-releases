@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-19T18:19:49.426Z",
+  "updated": "2026-12-19T18:26:17.760Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -183,19 +183,19 @@
       "color": "#e8402f",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/f1-monitor.png",
-      "version": "0.1.1",
-      "notes": "Overlay: tyres in wear colours, front wing damage always visible, bigger text.",
+      "version": "0.1.2",
+      "notes": "Steadier ERS plan: MEDIUM as home, boosts only from real surplus, NONE only as a short top-up (2025 and 2026).",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.1.1",
-          "file": "F1PitWall-0.1.1-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/f1-monitor-v0.1.1/F1PitWall-0.1.1-windows-x64-setup.exe.nxe",
+          "version": "0.1.2",
+          "file": "F1PitWall-0.1.2-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/f1-monitor-v0.1.2/F1PitWall-0.1.2-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "1090374c253baafdc3768a13132a06c2caaf9b1d23d4a05967ad544213f5df3c",
-          "sig": "uo5Sy4cschXEGk+GEZj09fZMkDonzggHtWWry6ulYgxkUWgAhuQZG20ljtUQzL7oOnvMAKgOo4iBuu9whTNkBQ==",
-          "size": 1868317,
-          "published": "2026-12-19T18:19:49.426Z",
+          "sha256": "84b483c844c4379dce6407c09f1744214a4668dae905c80a6493c7f00f51c9ed",
+          "sig": "GZTziE46xai+0OJGazGUdFjIU8ocQ9QwpEASmutoZqut099Y1Xc5R/aAPgDPrpKtk0LW3J94UHp9XEHLnmHwAg==",
+          "size": 1868453,
+          "published": "2026-12-19T18:26:17.760Z",
           "exe": "f1-pitwall.exe",
           "productName": "F1 Pit Wall"
         }
