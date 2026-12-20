@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-20T19:50:26.236Z",
+  "updated": "2026-12-20T19:53:09.299Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -12,8 +12,8 @@
       "color": "#8b5cf6",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
-      "version": "0.1.32",
-      "notes": "Glance: ondertitels gaan nu ook via AirPlay mee naar de tv",
+      "version": "0.1.33",
+      "notes": "Bijgewerkt: Glance",
       "planned": [],
       "platforms": {
         "windows": {
@@ -41,14 +41,14 @@
           "versionCode": 1006
         },
         "ios": {
-          "version": "0.1.32",
-          "file": "Nexus-0.1.32-ios.ipa",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.32/Nexus-0.1.32-ios.ipa",
+          "version": "0.1.33",
+          "file": "Nexus-0.1.33-ios.ipa",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.33/Nexus-0.1.33-ios.ipa",
           "encrypted": false,
-          "sha256": "62502ec9ba277185a63a19b284baa34a953f4dc1d4eb3c348c495c7bf369d49d",
-          "sig": "r3wn3d+DviYPpOKm6k3mlVZVbZRjopTdKGJCbKx1QIrAf68hnGTKnJeWnFlZ685rZihAZL1zZ5RIw7x50N0iAw==",
-          "size": 27897338,
-          "published": "2026-12-19T15:29:51.146Z",
+          "sha256": "71977c3d77ee5a1aba5ed4eb5048cc26388b35e50e417c6d06ae7c6eb3341844",
+          "sig": "9qEMO3Uqu+SAGTfgyI7iEriNMh+1Xi6i4rpyGCZpBsa0hSeWXar/qtcLXcvsepa96anXR6/3sgpFznTK2eTLCg==",
+          "size": 27905028,
+          "published": "2026-12-20T19:53:09.299Z",
           "bundleId": "app.nexus.ios"
         }
       }
