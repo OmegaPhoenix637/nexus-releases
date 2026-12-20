@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-19T18:26:17.760Z",
+  "updated": "2026-12-20T19:50:26.236Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -245,19 +245,19 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.4.6",
-      "notes": "Watch automatically also after a game; Twinnie wakes far less on noise and talk with 'twin' in it.",
+      "version": "4.4.7",
+      "notes": "Twinnie no longer wakes on sighs, microphone without crackle under load, Open fullscreen fills the screen, typing right away after Alt+Tab while watching.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.4.6",
-          "file": "Twincord-4.4.6-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.6/Twincord-4.4.6-windows-x64-setup.exe.nxe",
+          "version": "4.4.7",
+          "file": "Twincord-4.4.7-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.7/Twincord-4.4.7-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "74fcf002e072d2befc99464520b2e664a657d55d779383ef00e4af71ed489d27",
-          "sig": "RKDmaxeK/clinNuX9EMISuC0SNRUMFtfRHI4aZH3dTTX5l7ZHkdye4NKUGrCDPeh104PRsPxR7tSjP9PeDQqCA==",
-          "size": 21970279,
-          "published": "2026-12-19T18:13:32.922Z",
+          "sha256": "bb460f8aadc25854d6bc76db81797362acf650bcafad0a7cbb3805981b30bb2e",
+          "sig": "zOc1Ju1vYefxQXWEGui9qU+dTpCXFdaXD+nQkj3+3PepLyPxC8krtq53qyy/MO3o9fHOm2xD1GwoV7MBms+4Aw==",
+          "size": 21945920,
+          "published": "2026-12-20T19:50:26.236Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
