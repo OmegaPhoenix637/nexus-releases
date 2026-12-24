@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-24T17:18:33.000Z",
+  "updated": "2026-12-24T18:10:48.581Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -282,19 +282,19 @@
       "color": "#9d8cff",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/shard.png",
-      "version": "0.2.5",
-      "notes": "Frame generation werkt nu ook met vsync aan (vsync gaat vanzelf uit zolang FG draait). NVIDIA Reflex is een eigen instelling, ook zonder DLSS. Met DLSS aan staat de eigen TAA van de shaderpack uit: minder wazig.",
+      "version": "0.3.0",
+      "notes": "A calmer, sharper Shard: every page redrawn in one style, a stop button while you play, and a new in-game menu and HUD editor with icons, full descriptions and one-click reset. Fixed: going back to automatic memory, the default account or the default Java now sticks.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.2.5",
-          "file": "Shard-0.2.5-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/shard-v0.2.5/Shard-0.2.5-windows-x64-setup.exe.nxe",
+          "version": "0.3.0",
+          "file": "Shard-0.3.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/shard-v0.3.0/Shard-0.3.0-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "8ad6a101a014404fccf7c83f208a9de22312d9f45ddce21664a810327fdccaf0",
-          "sig": "47ZXa1AekhISRdkJ2w7aDXmN4Mmr5VAEjVl9YmrVJt3nJ2YvcGuDQo92V3pwQ8rGaeAHPoTBxqUuTlYweli4BQ==",
-          "size": 4285576,
-          "published": "2026-12-11T18:30:15.365Z",
+          "sha256": "18d6a8ee0bf088d54f7c12478bcc4287a8805ab083d8710e43780f6f3911792d",
+          "sig": "nFgntlN2GbDiWYWj46W88TYiLeWoaFfhUhse/m321khrn+HCgIVpwhzf01pgAG6e9e138X5w75KUtIf/AkDIDw==",
+          "size": 4356149,
+          "published": "2026-12-24T18:10:48.581Z",
           "exe": "shard.exe",
           "productName": "Shard"
         }
