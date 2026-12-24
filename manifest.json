@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-24T20:09:15.083Z",
+  "updated": "2026-12-24T20:11:42.342Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -210,7 +210,7 @@
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/zeroclip.png",
       "version": "0.4.1",
-      "notes": "See who uses how much cloud storage and what everyone's part of the bill is: Settings, Cloud, Cloud storage. Your cloud needs one update for this; until then you only see your own part.",
+      "notes": "New on your phone: a redesigned library with your newest clip up top, our own player (double tap to skip, slow motion, full screen), clips you watched stay on the phone, and your library opens straight away, offline too. Also new: see who uses how much cloud storage and what everyone's part of the bill is. Your cloud needs one update for that; until then you only see your own part.",
       "planned": [],
       "platforms": {
         "windows": {
@@ -227,16 +227,17 @@
           "productName": "ZeroClip"
         },
         "android": {
-          "version": "0.3.2",
-          "file": "ZeroClip-0.3.2-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.3.2/ZeroClip-0.3.2-android.apk.nxe",
+          "version": "0.4.1",
+          "file": "ZeroClip-0.4.1-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.4.1/ZeroClip-0.4.1-android.apk.nxe",
           "encrypted": true,
-          "sha256": "cf7d27035ca87f8d71fbfcf866ea5b17f1529e90d5af26a2c27998e16441dde9",
-          "sig": "8HJPpl25+KKL3rq/krY3Sat/MIw0ZMBwvABM/Umi1sKDXcVnIRKUze8pZ17o1KZtogeS4XG3X0ypxGjP7GwUAQ==",
-          "size": 5231642,
-          "published": "2026-12-07T15:55:38.463Z",
+          "sha256": "5f48ca91485a71feef7cdf2e72f4ece4e871e2d6eff269718d4dd9cd44469ee0",
+          "sig": "fTohftt9RtCrBNgMf4A5klr1LQmJl9E5ZNRLc6JVG0KWVWJOfUDVl6s+oF4Gpjrh5p0ChCylt0BQecnNgyOzDg==",
+          "size": 4904650,
+          "published": "2026-12-24T20:11:42.342Z",
+          "notes": "New on your phone: a redesigned library with your newest clip up top, our own player (double tap to skip, slow motion, full screen), clips you watched stay on the phone, and your library opens straight away, offline too. Also new: see who uses how much cloud storage and what everyone's part of the bill is. Your cloud needs one update for that; until then you only see your own part.",
           "package": "app.zeroclip.mobile",
-          "versionCode": 3002
+          "versionCode": 4001
         }
       }
     },
