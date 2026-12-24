@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-24T13:31:48.220Z",
+  "updated": "2026-12-24T13:37:09.413Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -65,16 +65,16 @@
       "planned": [],
       "platforms": {
         "android": {
-          "version": "0.5.6",
-          "file": "Glance-0.5.6-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.5.6/Glance-0.5.6-android.apk.nxe",
+          "version": "0.6.0",
+          "file": "Glance-0.6.0-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.6.0/Glance-0.6.0-android.apk.nxe",
           "encrypted": true,
-          "sha256": "84263eba3963d649f141e421a494ebfe033420ceaf3c2f20ac007eef7ccb2158",
-          "sig": "yvQBZUXxVTtzA/UsbBgF7Nd++zC88AMT27Dc3y42NadbaBTuGSkM95gzoT4BGNdI2TbiVrx+4QZ9jbO+VNPBDQ==",
-          "size": 8640248,
-          "published": "2026-12-17T12:53:32.410Z",
+          "sha256": "a4ec4a864056dfa0dffd1d875e1a81d34af50c796da4bbf0adfc036b8491ebf2",
+          "sig": "XBZ56e7lG4rBmyC4CEJ1F8a0U79Hmz/tzLM8EC3ciOQghpHzXMNLAQH6QpjCcdc7hU0FkFWb7p+cLdakO5KHBQ==",
+          "size": 9117628,
+          "published": "2026-12-24T13:37:09.413Z",
           "package": "app.glance.android",
-          "versionCode": 5006
+          "versionCode": 6000
         },
         "windows": {
           "version": "0.6.0",
