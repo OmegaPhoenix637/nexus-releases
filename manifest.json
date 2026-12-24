@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-24T13:09:54.226Z",
+  "updated": "2026-12-24T13:28:29.931Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -146,19 +146,19 @@
       "color": "#ff8a3d",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/plated.png",
-      "version": "0.2.1",
-      "notes": "Bereidingsstappen schalen mee als je het aantal personen aanpast (ook in de kookmodus). Prijzen van Jumbo, Plus, Dirk, DekaMarkt, Hoogvliet, Spar, Vomar en Poiesz (dagelijkse open prijslijst van Checkjebon.nl, zonder aanbiedingen); vergelijken gebruikt je eigen winkels.",
+      "version": "0.3.0",
+      "notes": "Nieuw ontwerp op elk scherm, kookmodus en 'wat eet je vandaag' op Home. Alle opgehaalde recepten in een keer naar je telefoon via een QR-code en wifi.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.2.1",
-          "file": "Plated-0.2.1-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/plated-v0.2.1/Plated-0.2.1-windows-x64-setup.exe.nxe",
+          "version": "0.3.0",
+          "file": "Plated-0.3.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/plated-v0.3.0/Plated-0.3.0-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "ca5914018e29318c23d3b0d076c99ce61a5f50fe6de1364fe8942977c4f05509",
-          "sig": "JSA8b3yFvMSOR0Dmag1qtYjX1UAyyBYDFmuUn+y8o5A3ZegEtycmqtxMQuKVpv3Cm8YatYEoRTK63IKeuQ6aAQ==",
-          "size": 6166689,
-          "published": "2026-12-03T09:26:44.123Z",
+          "sha256": "e8bfe08e546e4d221833ab4a5bd36292a32d8b61fc521eab25ce423ba63bfc54",
+          "sig": "QBz/FPazQWpWsRmIuP6cY8iZec/4GPqFA547a7jeNlgBT5BCCdN4D6T3puICxwOZ6L6ejqfsIOd96z6dcZXeAg==",
+          "size": 6349159,
+          "published": "2026-12-24T13:28:29.931Z",
           "exe": "plated.exe",
           "productName": "Plated"
         },
