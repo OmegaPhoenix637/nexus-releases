@@ -23,7 +23,7 @@
           "localizedDescription": "Bijgewerkt: Glance",
           "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.33/Nexus-0.1.33-ios.ipa",
           "size": 27905028,
-          "minOSVersion": "17.0"
+          "minOSVersion": "26.0"
         }
       ],
       "appPermissions": {

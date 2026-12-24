@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-23T16:26:46.828Z",
+  "updated": "2026-12-24T12:44:04.852Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -183,19 +183,19 @@
       "color": "#e8402f",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/f1-monitor.png",
-      "version": "0.1.2",
-      "notes": "Steadier ERS plan: MEDIUM as home, boosts only from real surplus, NONE only as a short top-up (2025 and 2026).",
+      "version": "0.2.0",
+      "notes": "New look: your own car big on screen, leaning team-colour blocks, a faster overlay. New ERS and tyre strategy, also in the rain. Lap review the moment you finish a lap. The engineer tells you which tyre to set and what to say on the radio.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.1.2",
-          "file": "F1PitWall-0.1.2-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/f1-monitor-v0.1.2/F1PitWall-0.1.2-windows-x64-setup.exe.nxe",
+          "version": "0.2.0",
+          "file": "F1PitWall-0.2.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/f1-monitor-v0.2.0/F1PitWall-0.2.0-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "84b483c844c4379dce6407c09f1744214a4668dae905c80a6493c7f00f51c9ed",
-          "sig": "GZTziE46xai+0OJGazGUdFjIU8ocQ9QwpEASmutoZqut099Y1Xc5R/aAPgDPrpKtk0LW3J94UHp9XEHLnmHwAg==",
-          "size": 1868453,
-          "published": "2026-12-19T18:26:17.760Z",
+          "sha256": "c8848f74b4f4f7ab696a74a3092417fdb70410ca2f807d28fe6459dfcf19cb91",
+          "sig": "3MEP1MMebIwBCd5gVffG4dWDqufms9Zq/55ZQettC489fkXy926gHTbn7zfLV5CnESz5Pu01E6b3rcILrC2qBg==",
+          "size": 2360768,
+          "published": "2026-12-24T12:44:04.852Z",
           "exe": "f1-pitwall.exe",
           "productName": "F1 Pit Wall"
         }
