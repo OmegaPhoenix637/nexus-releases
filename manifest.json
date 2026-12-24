@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-24T18:10:48.581Z",
+  "updated": "2026-12-24T18:43:04.552Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -12,19 +12,19 @@
       "color": "#8b5cf6",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
-      "version": "0.1.33",
-      "notes": "Bijgewerkt: Glance",
+      "version": "0.2.0",
+      "notes": "Nieuw ontwerp: elke app een eigen tegel, zien hoe ver een update is, en lezen wat er nieuw is. Nexus opent meteen, sluit apps niet meer ongevraagd en maakt een installatie altijd af. Updates komen ook goed terecht als je schijf een andere letter kreeg.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.1.10",
-          "file": "Nexus-0.1.10-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.10/Nexus-0.1.10-windows-x64-setup.exe",
+          "version": "0.2.0",
+          "file": "Nexus-0.2.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.2.0/Nexus-0.2.0-windows-x64-setup.exe",
           "encrypted": false,
-          "sha256": "f067485272100211621cb7d081ce39bde7672a37146cf6b52fc049527e1f6a06",
-          "sig": "gDBEx0miZhb0y7SX1R/tnIgz5DZBlghpx5zCkywHfWw4YF6bR09qHBydAyWdoG5cdD7R9KZzKG7vgH8YMxYwCA==",
-          "size": 2134126,
-          "published": "2026-11-27T18:36:45.667Z",
+          "sha256": "f3a9b1d300d2823f27e51042f81f9a65fe8de81684f6f63d8155fda57dd1f93f",
+          "sig": "Jue+D2ve8G83/Fbt4xtnjg5F35WtdbqfhZmrimgeWlZ3TL4YXR6lsvGmJ1gMrlJewPjc2AvsS38LQu0t8jC3DQ==",
+          "size": 2162458,
+          "published": "2026-12-24T18:43:04.552Z",
           "exe": "nexus-hub.exe",
           "productName": "Nexus"
         },
