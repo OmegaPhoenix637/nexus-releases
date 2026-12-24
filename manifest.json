@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-24T22:25:27.636Z",
+  "updated": "2026-12-24T22:33:37.138Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -249,7 +249,7 @@
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
       "version": "4.5.1",
-      "notes": "Calls end and start everywhere: a phone or PC that was asleep or offline for a moment catches up on what it missed, so it stops ringing when the other hangs up, and answering a call that is already over says so. Back online at once after sleep. Fixed: a freeze right after starting, and pictures, videos and files from a phone that lost their name and length. Both sides need 4.5.1 for the call fixes.",
+      "notes": "Twincord looks like the PC now: the same themes and drawn pictures, a new chat with albums, videos with their first picture, one message bar with everything in it, a new call screen, watching with the controls on top, two columns on a tablet and all settings in one place. Share a photo from any app straight into a chat. Calls work with the app closed, and stop ringing when the other hangs up.",
       "planned": [],
       "platforms": {
         "windows": {
@@ -266,16 +266,17 @@
           "productName": "Twincord"
         },
         "android": {
-          "version": "4.4.4",
-          "file": "Twincord-4.4.4-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.4/Twincord-4.4.4-android.apk.nxe",
+          "version": "4.5.1",
+          "file": "Twincord-4.5.1-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.5.1/Twincord-4.5.1-android.apk.nxe",
           "encrypted": true,
-          "sha256": "0a6acbef52030c17aa92b90efc810e62c62bea74f9c24783e5e852a63c8c5536",
-          "sig": "R8xqh0bYtwpr0FmS0SoSHwFQhsapdJbtivQ9bVMHVTGaN9mwejckqmigL1u5zMj/m7pKVhfh+XDd8GBO4e7IAg==",
-          "size": 27780238,
-          "published": "2026-12-13T14:35:16.923Z",
+          "sha256": "3ce696d259e3fc3e55ea0d2fcba772329d96706d13558711f800b396ec083eec",
+          "sig": "QwHvaHocS0OglmktCOc9q2BWQaX+uqbAwqVKy0dT1rVd6lnPkXugxtq8BilxQx8V1OWlobDdqPwe7Uz8nQaBAw==",
+          "size": 32853880,
+          "published": "2026-12-24T22:33:37.138Z",
+          "notes": "Twincord looks like the PC now: the same themes and drawn pictures, a new chat with albums, videos with their first picture, one message bar with everything in it, a new call screen, watching with the controls on top, two columns on a tablet and all settings in one place. Share a photo from any app straight into a chat. Calls work with the app closed, and stop ringing when the other hangs up.",
           "package": "app.twincord.mobile",
-          "versionCode": 4004004
+          "versionCode": 4005001
         }
       }
     },
