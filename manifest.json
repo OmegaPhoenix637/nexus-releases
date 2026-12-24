@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-24T14:31:52.662Z",
+  "updated": "2026-12-24T16:23:42.873Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -245,19 +245,19 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.4.8",
-      "notes": "A busy PC no longer makes voices crackle. New look with big buttons, share your screen from the viewer bar, every way to open a stream goes fullscreen. Screen sharing recovers without blurry pictures. Update both PCs.",
+      "version": "4.5.0",
+      "notes": "Every background is new: smooth 2D art in 4K, with Dune, Kena: Bridge of Spirits and The Finals added. A whole new look with floating panels. Twinnie sleeps when you don't need her, which frees about 900 MB of memory. Share while you watch, and sharing on a bad line stays sharp.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.4.8",
-          "file": "Twincord-4.4.8-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.8/Twincord-4.4.8-windows-x64-setup.exe.nxe",
+          "version": "4.5.0",
+          "file": "Twincord-4.5.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.5.0/Twincord-4.5.0-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "b67d9e8aa6a6004a319b9f2837761208566330f3699db21c471add3763a8a258",
-          "sig": "LMcIctp5AvhAb1MQt/3kzJI2LMQK7wQrjT86svMbgw91IHz1HPbq+TeQEcpbj5yS2t5qcizl5PjPaaIGpyu3Cw==",
-          "size": 22272346,
-          "published": "2026-12-24T13:09:54.226Z",
+          "sha256": "31b577d52d418ac4f65283d4100843880551181f81f1402738f98b0318c2b1ab",
+          "sig": "SHWUzXvodg8JntLeVCOK1nKj1cvP2atHGEOpMV72oGAjtbZlBdljSVSgikUBRdeEyLdpq37Zv83jE2UYpc0/DQ==",
+          "size": 40194146,
+          "published": "2026-12-24T16:23:42.873Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
