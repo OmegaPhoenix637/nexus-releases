@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-24T12:44:04.852Z",
+  "updated": "2026-12-24T13:09:54.226Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -245,19 +245,19 @@
       "color": "#3ddc97",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/twincord.png",
-      "version": "4.4.7",
-      "notes": "Twinnie no longer wakes on sighs, microphone without crackle under load, Open fullscreen fills the screen, typing right away after Alt+Tab while watching.",
+      "version": "4.4.8",
+      "notes": "A busy PC no longer makes voices crackle. New look with big buttons, share your screen from the viewer bar, every way to open a stream goes fullscreen. Screen sharing recovers without blurry pictures. Update both PCs.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "4.4.7",
-          "file": "Twincord-4.4.7-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.7/Twincord-4.4.7-windows-x64-setup.exe.nxe",
+          "version": "4.4.8",
+          "file": "Twincord-4.4.8-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/twincord-v4.4.8/Twincord-4.4.8-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "bb460f8aadc25854d6bc76db81797362acf650bcafad0a7cbb3805981b30bb2e",
-          "sig": "zOc1Ju1vYefxQXWEGui9qU+dTpCXFdaXD+nQkj3+3PepLyPxC8krtq53qyy/MO3o9fHOm2xD1GwoV7MBms+4Aw==",
-          "size": 21945920,
-          "published": "2026-12-20T19:50:26.236Z",
+          "sha256": "b67d9e8aa6a6004a319b9f2837761208566330f3699db21c471add3763a8a258",
+          "sig": "LMcIctp5AvhAb1MQt/3kzJI2LMQK7wQrjT86svMbgw91IHz1HPbq+TeQEcpbj5yS2t5qcizl5PjPaaIGpyu3Cw==",
+          "size": 22272346,
+          "published": "2026-12-24T13:09:54.226Z",
           "exe": "Twincord.exe",
           "productName": "Twincord"
         },
