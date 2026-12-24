@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-24T18:43:04.552Z",
+  "updated": "2026-12-24T19:26:29.625Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -13,7 +13,7 @@
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
       "version": "0.2.0",
-      "notes": "Nieuw ontwerp: elke app een eigen tegel, zien hoe ver een update is, en lezen wat er nieuw is. Nexus opent meteen, sluit apps niet meer ongevraagd en maakt een installatie altijd af. Updates komen ook goed terecht als je schijf een andere letter kreeg.",
+      "notes": "Nieuw ontwerp: elke app een eigen tegel, zien hoe ver een update is en lezen wat er nieuw is. Updates gaan vanzelf, ook op de achtergrond. De widget past zich aan en laat zien welke app een update heeft.",
       "planned": [],
       "platforms": {
         "windows": {
@@ -29,16 +29,17 @@
           "productName": "Nexus"
         },
         "android": {
-          "version": "0.1.6",
-          "file": "Nexus-0.1.6-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.6/Nexus-0.1.6-android.apk",
+          "version": "0.2.0",
+          "file": "Nexus-0.2.0-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.2.0/Nexus-0.2.0-android.apk",
           "encrypted": false,
-          "sha256": "56dee505e7175abd7f6450844e33bce719ce68835c931ae9b09ee8fb28d6d592",
-          "sig": "DTBwWhZLQ0isV82SMvJpiJJOT4cokCBPbUpzisPQfXg3XJasPcMia1jFPVWtMMOIK154aC8TwQhWUKzayYu9AQ==",
-          "size": 4952389,
-          "published": "2026-11-23T19:05:25.276Z",
+          "sha256": "e328169547ba10d2fed50738a271687bd27a828d3d082e24350df26c84e4f6a5",
+          "sig": "+roMA64wm3tHx+p8wJbFATh9jBp+ad3N2vO8h4y11IePfRv9yqLOkbxpy85bdDkSUB+jlaBTXsv0wkJuWkL8BA==",
+          "size": 5314362,
+          "published": "2026-12-24T19:26:29.625Z",
+          "notes": "Nieuw ontwerp: elke app een eigen tegel, zien hoe ver een update is en lezen wat er nieuw is. Updates gaan vanzelf, ook op de achtergrond. De widget past zich aan en laat zien welke app een update heeft.",
           "package": "app.nexus.hub",
-          "versionCode": 1006
+          "versionCode": 2000
         },
         "ios": {
           "version": "0.1.33",

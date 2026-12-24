@@ -20,7 +20,7 @@
           "version": "0.1.33",
           "buildVersion": "1033",
           "date": "2026-12-20T19:53:09.299Z",
-          "localizedDescription": "Nieuw ontwerp: elke app een eigen tegel, zien hoe ver een update is, en lezen wat er nieuw is. Nexus opent meteen, sluit apps niet meer ongevraagd en maakt een installatie altijd af. Updates komen ook goed terecht als je schijf een andere letter kreeg.",
+          "localizedDescription": "Nieuw ontwerp: elke app een eigen tegel, zien hoe ver een update is en lezen wat er nieuw is. Updates gaan vanzelf, ook op de achtergrond. De widget past zich aan en laat zien welke app een update heeft.",
           "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.33/Nexus-0.1.33-ios.ipa",
           "size": 27905028,
           "minOSVersion": "26.0"
