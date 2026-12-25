@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-25T03:12:32.821Z",
+  "updated": "2026-12-25T05:50:16.757Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -112,8 +112,8 @@
       "color": "#22d3ee",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/trace.png",
-      "version": "0.3.0",
-      "notes": "Nieuw ontwerp, rustiger en strakker. Betere agenda met doorlopende balken, startscherm met echte voorbeelden, alles maken met één knop, en geen dubbele documenten meer na syncen.",
+      "version": "0.3.1",
+      "notes": "Wat je typt kan niet meer verdwijnen als er tegelijk een wijziging van een ander apparaat binnenkomt, ook niet als je Trace meteen daarna sluit. Je cursor blijft daarbij bij je woorden, en Ctrl+Z haalt alleen weg wat je zelf deed. Lukt opslaan even niet, dan probeert Trace het vanzelf opnieuw. Zoekresultaten zijn beter leesbaar en een nieuwe vault legt uit hoe je begint.",
       "planned": [],
       "platforms": {
         "android": {
@@ -129,14 +129,15 @@
           "versionCode": 2003
         },
         "windows": {
-          "version": "0.3.0",
-          "file": "Trace-0.3.0-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/trace-v0.3.0/Trace-0.3.0-windows-x64-setup.exe.nxe",
+          "version": "0.3.1",
+          "file": "Trace-0.3.1-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/trace-v0.3.1/Trace-0.3.1-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "9af79fe9a40dc3024bb0130df5f12aad94337ae97e8c72e449650955d2ecca06",
-          "sig": "jXwkwBcmEJpLkSmvJh4qzGHR8peZLvdad3KAysEGh74vOmUE1qbHZFYIL8IEeFz8t8JTsZng/ICuJxu7vW+cAw==",
-          "size": 9335215,
-          "published": "2026-12-24T17:18:33.000Z",
+          "sha256": "76879d05e1708a1293eac73542c32a1ed3b804c94f0c7676eba247840c37ffef",
+          "sig": "dKdHu5o9/QoUG6DE3ifp01Ri7VA/OGpx+Q/jzfGVgUaozjHrKeqWnksL9w4JP/4FTSc0fhM+BBmCfuGuMkXUAg==",
+          "size": 9366545,
+          "published": "2026-12-25T05:50:16.757Z",
+          "notes": "Wat je typt kan niet meer verdwijnen als er tegelijk een wijziging van een ander apparaat binnenkomt, ook niet als je Trace meteen daarna sluit. Je cursor blijft daarbij bij je woorden, en Ctrl+Z haalt alleen weg wat je zelf deed. Lukt opslaan even niet, dan probeert Trace het vanzelf opnieuw. Zoekresultaten zijn beter leesbaar en een nieuwe vault legt uit hoe je begint.",
           "exe": "trace-desktop.exe",
           "productName": "Trace"
         }
