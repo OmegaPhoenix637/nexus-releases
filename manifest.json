@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-25T05:50:16.757Z",
+  "updated": "2026-12-25T06:32:36.306Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -112,8 +112,8 @@
       "color": "#22d3ee",
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/trace.png",
-      "version": "0.3.1",
-      "notes": "Wat je typt kan niet meer verdwijnen als er tegelijk een wijziging van een ander apparaat binnenkomt, ook niet als je Trace meteen daarna sluit. Je cursor blijft daarbij bij je woorden, en Ctrl+Z haalt alleen weg wat je zelf deed. Lukt opslaan even niet, dan probeert Trace het vanzelf opnieuw. Zoekresultaten zijn beter leesbaar en een nieuwe vault legt uit hoe je begint.",
+      "version": "0.3.2",
+      "notes": "Synchroniseren loopt niet meer vast op een bestand van meer dan 100 MB: dat blijft op je pc staan en al het andere gaat gewoon door. Grote bestanden die een telefoon had leeggemaakt krijgen hun inhoud vanzelf terug. Bestanden die ineens leeg zijn worden tegengehouden voor ze naar GitHub gaan. Verdwijnt er op een ander apparaat veel tegelijk, dan kun je alles hier houden en terugzetten op GitHub. Het sync-venster zegt nu in gewone woorden wat er aan de hand is.",
       "planned": [],
       "platforms": {
         "android": {
@@ -129,15 +129,15 @@
           "versionCode": 2003
         },
         "windows": {
-          "version": "0.3.1",
-          "file": "Trace-0.3.1-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/trace-v0.3.1/Trace-0.3.1-windows-x64-setup.exe.nxe",
+          "version": "0.3.2",
+          "file": "Trace-0.3.2-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/trace-v0.3.2/Trace-0.3.2-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "76879d05e1708a1293eac73542c32a1ed3b804c94f0c7676eba247840c37ffef",
-          "sig": "dKdHu5o9/QoUG6DE3ifp01Ri7VA/OGpx+Q/jzfGVgUaozjHrKeqWnksL9w4JP/4FTSc0fhM+BBmCfuGuMkXUAg==",
-          "size": 9366545,
-          "published": "2026-12-25T05:50:16.757Z",
-          "notes": "Wat je typt kan niet meer verdwijnen als er tegelijk een wijziging van een ander apparaat binnenkomt, ook niet als je Trace meteen daarna sluit. Je cursor blijft daarbij bij je woorden, en Ctrl+Z haalt alleen weg wat je zelf deed. Lukt opslaan even niet, dan probeert Trace het vanzelf opnieuw. Zoekresultaten zijn beter leesbaar en een nieuwe vault legt uit hoe je begint.",
+          "sha256": "3ef8862bf8029bf8860bb85bdf30ae058b49ca733ffc9dbc63fb67039af94d35",
+          "sig": "1xTaP1gZCqx0ktUnEGonn0pUvmaR3Y9S9ThgyL+2OgOlwJ/2qx6XeBpCRBNxBBjpyhg4VjimySIa4OUkGWfnCw==",
+          "size": 9389515,
+          "published": "2026-12-25T06:32:36.306Z",
+          "notes": "Synchroniseren loopt niet meer vast op een bestand van meer dan 100 MB: dat blijft op je pc staan en al het andere gaat gewoon door. Grote bestanden die een telefoon had leeggemaakt krijgen hun inhoud vanzelf terug. Bestanden die ineens leeg zijn worden tegengehouden voor ze naar GitHub gaan. Verdwijnt er op een ander apparaat veel tegelijk, dan kun je alles hier houden en terugzetten op GitHub. Het sync-venster zegt nu in gewone woorden wat er aan de hand is.",
           "exe": "trace-desktop.exe",
           "productName": "Trace"
         }
