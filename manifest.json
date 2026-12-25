@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-25T03:08:02.873Z",
+  "updated": "2026-12-25T03:12:32.821Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -62,7 +62,7 @@
       "mode": "exclusive",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/glance.png",
       "version": "0.7.0",
-      "notes": "Kies bij een film of serie de taal van het geluid of de ondertiteling. Heeft deze bron die taal niet, dan zoekt Glance de beste bron die hem wel heeft en gaat op dezelfde plek verder. Je IPTV-aanbieder doet nu mee als bron bij films en series (uit te zetten bij Instellingen, Afspelen). Ondertitels staan niet meer achter de knoppen en vensters wijken voor het toetsenbord.",
+      "notes": "Kies bij een film of serie de taal van het geluid of de ondertiteling. Heeft deze bron die taal niet, dan zoekt Glance de beste bron die hem wel heeft en gaat op dezelfde plek verder. Je IPTV-aanbieder doet nu mee als bron bij films en series (uit te zetten bij Instellingen, Afspelen). Glance kiest zelf het goede geluidsspoor en gaat weg van een bron in een taal die je niet verstaat.",
       "planned": [],
       "platforms": {
         "android": {
@@ -79,14 +79,15 @@
           "versionCode": 7000
         },
         "windows": {
-          "version": "0.6.0",
-          "file": "Glance-0.6.0-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.6.0/Glance-0.6.0-windows-x64-setup.exe.nxe",
+          "version": "0.7.0",
+          "file": "Glance-0.7.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/glance-v0.7.0/Glance-0.7.0-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "581c407581b8de05733eaeb2fa8dca1d8c67bd074d288a0b3af61b9a3f9e0e43",
-          "sig": "XwhjrFuUqRstuIGnLX8tOeafVIpjeyxn2QJvk7Mhxvt8q+B+RUOQz5H+Y44D7hq5AHM1dPM+RM7wNgIiJe4dAw==",
-          "size": 72924016,
-          "published": "2026-12-24T13:31:48.220Z",
+          "sha256": "1ff6000edc241c9199744b9d248de6cf2cdcb7b8a670894d78460f1bff3611f3",
+          "sig": "sv15DEM+gqTwXH2XenrXIZnt9BmOV+YIN1yMQsxP0h1W2+MYFuV96Af80KqCXIQf39gRD/5KNKEo+EOHtcaTBw==",
+          "size": 72946666,
+          "published": "2026-12-25T03:12:32.821Z",
+          "notes": "Kies bij een film of serie de taal van het geluid of de ondertiteling. Heeft deze bron die taal niet, dan zoekt Glance de beste bron die hem wel heeft en gaat op dezelfde plek verder. Je IPTV-aanbieder doet nu mee als bron bij films en series (uit te zetten bij Instellingen, Afspelen). Glance kiest zelf het goede geluidsspoor en gaat weg van een bron in een taal die je niet verstaat.",
           "exe": "glance-desktop.exe",
           "productName": "Glance"
         },
