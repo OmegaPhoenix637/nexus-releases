@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-27T19:19:28.158Z",
+  "updated": "2026-12-27T19:44:10.858Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -187,20 +187,20 @@
       "color": "#e8402f",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/f1-monitor.png",
-      "version": "0.4.0",
-      "notes": "Battery advice rebuilt: practice keeps your battery level, qualifying and time trial use it all, the race lasts to the flag, for both 2025 and 2026 cars. New Engineer tab: pick your tyre, lap or plan by click, text or voice and see what it costs. Overlay: fastest sectors and who has them, front wing and tyre damage.",
+      "version": "0.4.1",
+      "notes": "One button for the game and your engineer: choose RB (the radio button of the game) on the Engineer tab, say \"set soft tyres\" once, and the game sets them while he changes the plan. He also understands the tyre sentences better.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.4.0",
-          "file": "F1PitWall-0.4.0-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/f1-monitor-v0.4.0/F1PitWall-0.4.0-windows-x64-setup.exe.nxe",
+          "version": "0.4.1",
+          "file": "F1PitWall-0.4.1-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/f1-monitor-v0.4.1/F1PitWall-0.4.1-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "b079a332381bcfdcac66c2412d5c3668282cb0697f66f4bf1583df9a3b91c540",
-          "sig": "qUVKQcY3MWptAZ/KwiId7hNUhhbm/Ne5oYEGv6Qc6zoqCcb12AucdBXqDrDROd3YIZUGAaOcvrEpI4urBtE2Aw==",
-          "size": 3188403,
-          "published": "2026-12-27T19:19:28.158Z",
-          "notes": "Battery advice rebuilt: practice keeps your battery level, qualifying and time trial use it all, the race lasts to the flag, for both 2025 and 2026 cars. New Engineer tab: pick your tyre, lap or plan by click, text or voice and see what it costs. Overlay: fastest sectors and who has them, front wing and tyre damage.",
+          "sha256": "37cdfc1652c9b830abe4328b6e8805949f9d7fd813dbdaba8590dac00aa5e813",
+          "sig": "SMKhZW9kTMw15TWosuUx4+oyvrWUaW1DhJgIp7pN+1w22UjQ+KLkYI6cq0jlJEUKKPvphD1HFn8jLWBoNbgGBA==",
+          "size": 3196425,
+          "published": "2026-12-27T19:44:10.858Z",
+          "notes": "One button for the game and your engineer: choose RB (the radio button of the game) on the Engineer tab, say \"set soft tyres\" once, and the game sets them while he changes the plan. He also understands the tyre sentences better.",
           "exe": "f1-pitwall.exe",
           "productName": "F1 Pit Wall"
         }
