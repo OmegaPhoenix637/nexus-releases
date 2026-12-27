@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-25T07:10:00.724Z",
+  "updated": "2026-12-27T19:19:28.158Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -187,19 +187,20 @@
       "color": "#e8402f",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/f1-monitor.png",
-      "version": "0.3.0",
-      "notes": "Engineer on the radio: he talks to you and answers your questions. Hold a key, a wheel button or a Steam Controller button and ask. Light mode needs no video memory. Off until you switch it on in Settings.",
+      "version": "0.4.0",
+      "notes": "Battery advice rebuilt: practice keeps your battery level, qualifying and time trial use it all, the race lasts to the flag, for both 2025 and 2026 cars. New Engineer tab: pick your tyre, lap or plan by click, text or voice and see what it costs. Overlay: fastest sectors and who has them, front wing and tyre damage.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.3.0",
-          "file": "F1PitWall-0.3.0-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/f1-monitor-v0.3.0/F1PitWall-0.3.0-windows-x64-setup.exe.nxe",
+          "version": "0.4.0",
+          "file": "F1PitWall-0.4.0-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/f1-monitor-v0.4.0/F1PitWall-0.4.0-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "1b7f43d995a2e1a84cbeed62760f8d8cc47ec927d145aa2e6c25f91c9f37d1c3",
-          "sig": "KrLoMpg9L5H+VZuogfotKS3koKnVWwKFa/tZvm5KsQtCk+QqbMrEh/WCh391yYfVURXOsHmctuLV8Xup1JUCAQ==",
-          "size": 3120122,
-          "published": "2026-12-24T14:31:52.662Z",
+          "sha256": "b079a332381bcfdcac66c2412d5c3668282cb0697f66f4bf1583df9a3b91c540",
+          "sig": "qUVKQcY3MWptAZ/KwiId7hNUhhbm/Ne5oYEGv6Qc6zoqCcb12AucdBXqDrDROd3YIZUGAaOcvrEpI4urBtE2Aw==",
+          "size": 3188403,
+          "published": "2026-12-27T19:19:28.158Z",
+          "notes": "Battery advice rebuilt: practice keeps your battery level, qualifying and time trial use it all, the race lasts to the flag, for both 2025 and 2026 cars. New Engineer tab: pick your tyre, lap or plan by click, text or voice and see what it costs. Overlay: fastest sectors and who has them, front wing and tyre damage.",
           "exe": "f1-pitwall.exe",
           "productName": "F1 Pit Wall"
         }
