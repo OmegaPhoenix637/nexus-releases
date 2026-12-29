@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2026-12-27T19:44:10.858Z",
+  "updated": "2026-12-29T20:34:31.831Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -187,20 +187,20 @@
       "color": "#e8402f",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/f1-monitor.png",
-      "version": "0.4.1",
-      "notes": "One button for the game and your engineer: choose RB (the radio button of the game) on the Engineer tab, say \"set soft tyres\" once, and the game sets them while he changes the plan. He also understands the tyre sentences better.",
+      "version": "0.4.2",
+      "notes": "NONE en BOOST komen in korte stukken: niet meer eerst lang BOOST en dan alleen NONE. In kwalificatie geen NONE, de accu gaat over de hele ronde. Komt er misschien regen, dan wacht hij met een bandenadvies tot het zekerder is.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.4.1",
-          "file": "F1PitWall-0.4.1-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/f1-monitor-v0.4.1/F1PitWall-0.4.1-windows-x64-setup.exe.nxe",
+          "version": "0.4.2",
+          "file": "F1PitWall-0.4.2-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/f1-monitor-v0.4.2/F1PitWall-0.4.2-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "37cdfc1652c9b830abe4328b6e8805949f9d7fd813dbdaba8590dac00aa5e813",
-          "sig": "SMKhZW9kTMw15TWosuUx4+oyvrWUaW1DhJgIp7pN+1w22UjQ+KLkYI6cq0jlJEUKKPvphD1HFn8jLWBoNbgGBA==",
-          "size": 3196425,
-          "published": "2026-12-27T19:44:10.858Z",
-          "notes": "One button for the game and your engineer: choose RB (the radio button of the game) on the Engineer tab, say \"set soft tyres\" once, and the game sets them while he changes the plan. He also understands the tyre sentences better.",
+          "sha256": "22f4f807c365a64be9747ca2e9c8d9415c38b9016c7ba649c1dfd3cd0cdd8846",
+          "sig": "M8u/Hs49WnzAgWfhFod37YMq8pKhrjTW8rM/jsTUtRKy680eKjdOc4TUN856DV4OT6eOk6InBXARM8ZX7O0QBA==",
+          "size": 3204032,
+          "published": "2026-12-29T20:34:31.831Z",
+          "notes": "NONE en BOOST komen in korte stukken: niet meer eerst lang BOOST en dan alleen NONE. In kwalificatie geen NONE, de accu gaat over de hele ronde. Komt er misschien regen, dan wacht hij met een bandenadvies tot het zekerder is.",
           "exe": "f1-pitwall.exe",
           "productName": "F1 Pit Wall"
         }
