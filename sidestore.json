@@ -17,12 +17,12 @@
       "tintColor": "8b5cf6",
       "versions": [
         {
-          "version": "0.1.33",
-          "buildVersion": "1033",
-          "date": "2026-12-20T19:53:09.299Z",
-          "localizedDescription": "Nieuw ontwerp: elke app een eigen tegel, zien hoe ver een update is en lezen wat er nieuw is. Updates gaan vanzelf, ook op de achtergrond. De widget past zich aan en laat zien welke app een update heeft.",
-          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.33/Nexus-0.1.33-ios.ipa",
-          "size": 27905028,
+          "version": "0.2.2",
+          "buildVersion": "2002",
+          "date": "2027-01-01T17:16:18.197Z",
+          "localizedDescription": "Clips die met je gedeeld zijn zie je meteen, ook via een link. Het statusbolletje in de Twincord-chat heeft weer de goede kleur. Nieuw ontwerp voor alle apps, en synchroniseren in Trace maakt geen grote bestanden meer leeg.",
+          "downloadURL": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.2.2/Nexus-0.2.2-ios.ipa",
+          "size": 40802134,
           "minOSVersion": "26.0"
         }
       ],

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2027-01-01T17:14:31.760Z",
+  "updated": "2027-01-01T17:16:18.197Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -12,8 +12,8 @@
       "color": "#8b5cf6",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/nexus-hub.png",
-      "version": "0.2.0",
-      "notes": "Nieuw ontwerp: elke app een eigen tegel, zien hoe ver een update is en lezen wat er nieuw is. Updates gaan vanzelf, ook op de achtergrond. De widget past zich aan en laat zien welke app een update heeft.",
+      "version": "0.2.2",
+      "notes": "Clips die met je gedeeld zijn zie je meteen, ook via een link. Het statusbolletje in de Twincord-chat heeft weer de goede kleur. Nieuw ontwerp voor alle apps, en synchroniseren in Trace maakt geen grote bestanden meer leeg.",
       "planned": [],
       "platforms": {
         "windows": {
@@ -42,14 +42,15 @@
           "versionCode": 2000
         },
         "ios": {
-          "version": "0.1.33",
-          "file": "Nexus-0.1.33-ios.ipa",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.1.33/Nexus-0.1.33-ios.ipa",
+          "version": "0.2.2",
+          "file": "Nexus-0.2.2-ios.ipa",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/nexus-hub-v0.2.2/Nexus-0.2.2-ios.ipa",
           "encrypted": false,
-          "sha256": "71977c3d77ee5a1aba5ed4eb5048cc26388b35e50e417c6d06ae7c6eb3341844",
-          "sig": "9qEMO3Uqu+SAGTfgyI7iEriNMh+1Xi6i4rpyGCZpBsa0hSeWXar/qtcLXcvsepa96anXR6/3sgpFznTK2eTLCg==",
-          "size": 27905028,
-          "published": "2026-12-20T19:53:09.299Z",
+          "sha256": "d5a92cb219ab8185e2c20f50999abebc61f5b7b4e54eb4e7cc82d4374dcbaf8f",
+          "sig": "biEOI4wvU3B1Ldi13eTb93EsOpcfBhCKoy5LIqpeYYkZXBUaHntDy0dFbsElNjMWLHQN3dZmac9LOVrOQ2UuCA==",
+          "size": 40802134,
+          "published": "2027-01-01T17:16:18.197Z",
+          "notes": "Clips die met je gedeeld zijn zie je meteen, ook via een link. Het statusbolletje in de Twincord-chat heeft weer de goede kleur. Nieuw ontwerp voor alle apps, en synchroniseren in Trace maakt geen grote bestanden meer leeg.",
           "bundleId": "app.nexus.ios"
         }
       }
