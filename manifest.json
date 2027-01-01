@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Nexus",
-  "updated": "2027-01-01T17:16:18.197Z",
+  "updated": "2027-01-01T20:30:09.186Z",
   "publicKey": "7NMH1W7r/8FJmCyDdKQ8Ox+B+h5/FSuxbWHVnB1SunY=",
   "gate": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/gate.json",
   "apps": {
@@ -214,35 +214,35 @@
       "color": "#35d3f0",
       "mode": "background",
       "icon": "https://raw.githubusercontent.com/OmegaPhoenix637/nexus-releases/main/icons/zeroclip.png",
-      "version": "0.5.1",
-      "notes": "Een clip die met je gedeeld is zie je nu meteen, ook via een link. Opnemen gebruikt geen geheugen meer voor de clipbuffer, en clippen tijdens een opname blijft werken. Een clip uit de cloud zet je met een knop weer op je pc.",
+      "version": "0.5.2",
+      "notes": "Gedeelde clips spelen nu ook op de telefoon. Een clip van 4K of 120 fps was te zwaar voor de meeste telefoons; die krijgt nu een lichtere kopie, en de clip zelf blijft in volle kwaliteit bewaard. Clips die al in de cloud staan krijgen die kopie vanzelf, met dezelfde link.",
       "planned": [],
       "platforms": {
         "windows": {
-          "version": "0.5.1",
-          "file": "ZeroClip-0.5.1-windows-x64-setup.exe",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.5.1/ZeroClip-0.5.1-windows-x64-setup.exe.nxe",
+          "version": "0.5.2",
+          "file": "ZeroClip-0.5.2-windows-x64-setup.exe",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.5.2/ZeroClip-0.5.2-windows-x64-setup.exe.nxe",
           "encrypted": true,
-          "sha256": "220f903d052a6c555c4d7cb68615ff550d9310b4a9c2a88a3a17be6af1992c16",
-          "sig": "83hXIyJKXLRq+T5MlpofocS3LSljCpkers+h7Kb1T7xqiTvbI9XETi2ROnII5u5LuMJjUDAddVrPusbCMeIkDQ==",
-          "size": 56164929,
-          "published": "2027-01-01T17:14:31.760Z",
-          "notes": "Een clip die met je gedeeld is zie je nu meteen, ook via een link. Opnemen gebruikt geen geheugen meer voor de clipbuffer, en clippen tijdens een opname blijft werken. Een clip uit de cloud zet je met een knop weer op je pc.",
+          "sha256": "8e76e4d23c24f56d3aba5b9e4a02e87801eaf4a10d388a726fb4b65e06fe0280",
+          "sig": "czTZm4nFBkwwltrYiR2vvzz4sPAhRyssQQBCG18LkOP1ZsSb3daozC2QmgnpZvJhH6dW3wd2cJZPvDO1vUoiAQ==",
+          "size": 56192357,
+          "published": "2027-01-01T20:30:09.186Z",
+          "notes": "Gedeelde clips spelen nu ook op de telefoon. Een clip van 4K of 120 fps was te zwaar voor de meeste telefoons; die krijgt nu een lichtere kopie, en de clip zelf blijft in volle kwaliteit bewaard. Clips die al in de cloud staan krijgen die kopie vanzelf, met dezelfde link.",
           "exe": "zeroclip.exe",
           "productName": "ZeroClip"
         },
         "android": {
-          "version": "0.5.1",
-          "file": "ZeroClip-0.5.1-android.apk",
-          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.5.1/ZeroClip-0.5.1-android.apk.nxe",
+          "version": "0.5.2",
+          "file": "ZeroClip-0.5.2-android.apk",
+          "url": "https://github.com/OmegaPhoenix637/nexus-releases/releases/download/zeroclip-v0.5.2/ZeroClip-0.5.2-android.apk.nxe",
           "encrypted": true,
-          "sha256": "915faea807ea32a6d202f825bf0c78100c78adfb96d0607759c481a3f14dc81d",
-          "sig": "2rKpvO6JFxMN4Te3kgJDYH26jh8mIi+5NR5oSYXpTa89jv1HiloTPpkrjaYJz8edTvRHuJDaFVLiXFnOIRL4AQ==",
+          "sha256": "078e58ed20672de6ff590825454b2f073d482cc7eaa74e8f976e60ffd8d5b784",
+          "sig": "xztecxXNnxO1GdCxMWjfvbhZY4DagSkmJNsGFry+pJ7E5rsyvmRPcXsIR3Hcl00eFGmD+J2RR0xpoWD/FLWeBA==",
           "size": 4904650,
-          "published": "2027-01-01T17:14:31.760Z",
-          "notes": "Een clip die met je gedeeld is zie je nu meteen, ook via een link. Opnemen gebruikt geen geheugen meer voor de clipbuffer, en clippen tijdens een opname blijft werken. Een clip uit de cloud zet je met een knop weer op je pc.",
+          "published": "2027-01-01T20:30:09.186Z",
+          "notes": "Gedeelde clips spelen nu ook op de telefoon. Een clip van 4K of 120 fps was te zwaar voor de meeste telefoons; die krijgt nu een lichtere kopie, en de clip zelf blijft in volle kwaliteit bewaard. Clips die al in de cloud staan krijgen die kopie vanzelf, met dezelfde link.",
           "package": "app.zeroclip.mobile",
-          "versionCode": 5001
+          "versionCode": 5002
         }
       }
     },
